@@ -1,0 +1,11 @@
+model,mode,temp,category_stable,urgency_stable,needs_human_stable
+llama3.2:3b,enforced,0.0,1.0,1.0,1.0
+llama3.2:3b,enforced,0.7,0.88,0.5,0.75
+llama3.2:3b,prompt_only,0.0,1.0,1.0,1.0
+llama3.2:3b,prompt_only,0.7,0.75,0.5,0.75
+mistral:7b,enforced,0.0,0.88,1.0,1.0
+mistral:7b,enforced,0.7,1.0,0.88,1.0
+mistral:7b,prompt_only,0.0,1.0,1.0,1.0
+mistral:7b,prompt_only,0.7,1.0,0.38,0.75
+phi4-mini,enforced,0.0,1.0,1.0,1.0
+phi4-mini,enforced,0.7,1.0,0.88,0.88
