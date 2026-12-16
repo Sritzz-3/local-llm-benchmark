@@ -186,39 +186,37 @@ phi4-mini,Q8_0,i04,"```json
 ```",True
 phi4-mini,Q8_0,i05,Buenos días,True
 mistral:7b,Q4_K_M,k01,Canberra,True
-mistral:7b,Q4_K_M,k02,Au,True
+mistral:7b,Q4_K_M,k02,The chemical symbol for gold is Au.,True
 mistral:7b,Q4_K_M,k03,Jane Austen,True
-mistral:7b,Q4_K_M,k04,7,True
+mistral:7b,Q4_K_M,k04,7.,True
 mistral:7b,Q4_K_M,k05,Jupiter,True
 mistral:7b,Q4_K_M,k06,1945,True
-mistral:7b,Q4_K_M,k07,"299,792 km/s",True
+mistral:7b,Q4_K_M,k07,"299,792.",True
 mistral:7b,Q4_K_M,k08,Mitochondria,True
-mistral:7b,Q4_K_M,k09,HTML stands for Hyper Text Markup Language.,True
+mistral:7b,Q4_K_M,k09,HTML stands for Hypertext Markup Language.,True
 mistral:7b,Q4_K_M,k10,O(log n),True
-mistral:7b,Q4_K_M,r01,408,True
+mistral:7b,Q4_K_M,r01,Answer: 416,False
 mistral:7b,Q4_K_M,r02,150,True
-mistral:7b,Q4_K_M,r03,$4.50,False
-mistral:7b,Q4_K_M,r04,55,True
-mistral:7b,Q4_K_M,r05,162,True
-mistral:7b,Q4_K_M,r06,Carol,True
-mistral:7b,Q4_K_M,r07,"36
-
-(For future reference, 15% of 240 is calculated by multiplying 240 by 0.15, which equals 36.)",True
-mistral:7b,Q4_K_M,r08,12,True
+mistral:7b,Q4_K_M,r03,$3.60,False
+mistral:7b,Q4_K_M,r04,The sum of the integers from 1 to 10 is 55.,True
+mistral:7b,Q4_K_M,r05,The next number in the sequence is 162.,True
+mistral:7b,Q4_K_M,r06,Carol is the youngest.,True
+mistral:7b,Q4_K_M,r07,18,False
+mistral:7b,Q4_K_M,r08,The square root of 144 is 12.,True
 mistral:7b,Q4_K_M,r09,9,True
 mistral:7b,Q4_K_M,r10,17,True
-mistral:7b,Q4_K_M,e01,priya.sharma@example.com,True
+mistral:7b,Q4_K_M,e01,Priya.Sharma@example.com,True
 mistral:7b,Q4_K_M,e02,14 March 2025,True
-mistral:7b,Q4_K_M,e03,4500,True
+mistral:7b,Q4_K_M,e03,"Total amount due: ₹4,500",True
 mistral:7b,Q4_K_M,e04,Bengaluru,True
-mistral:7b,Q4_K_M,e05,Phone $500,False
-mistral:7b,Q4_K_M,i01,Affirmative.,False
+mistral:7b,Q4_K_M,e05,Tablet $300.,True
+mistral:7b,Q4_K_M,i01,YES,True
 mistral:7b,Q4_K_M,i02,"Apples, Bananas, Oranges",True
 mistral:7b,Q4_K_M,i03,BANANA,True
 mistral:7b,Q4_K_M,i04,"{
- ""ok"": true
+    ""ok"": true
 }",True
-mistral:7b,Q4_K_M,i05,Buenos días,True
+mistral:7b,Q4_K_M,i05,Buenos días.,True
 mistral:7b,Q5_K_M,k01,Canberra,True
 mistral:7b,Q5_K_M,k02,The chemical symbol for gold is Au.,True
 mistral:7b,Q5_K_M,k03,Jane Austen,True

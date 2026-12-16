@@ -10,7 +10,7 @@ VARIANTS = {
     "phi4-mini": {"Q4_K_M": "phi4-mini",
                   "Q5_K_M": "sam860/phi4-mini:3.8b-Q5_K_M",
                   "Q8_0": "phi4-mini:3.8b-q8_0"},
-    "mistral:7b": {"Q4_K_M": "mistral:7b",
+    "mistral:7b": {"Q4_K_M": "mistral:7b-instruct-q4_K_M",
                    "Q5_K_M": "mistral:7b-instruct-q5_K_M",
                    "Q8_0": "mistral:7b-instruct-q8_0"},
 }
