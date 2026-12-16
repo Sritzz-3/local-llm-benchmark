@@ -1,0 +1,285 @@
+family,quant,id,response,correct
+llama3.2:3b,Q4_K_M,k01,Canberra.,True
+llama3.2:3b,Q4_K_M,k02,Au,True
+llama3.2:3b,Q4_K_M,k03,Jane Austen.,True
+llama3.2:3b,Q4_K_M,k04,7,True
+llama3.2:3b,Q4_K_M,k05,Jupiter.,True
+llama3.2:3b,Q4_K_M,k06,1945.,True
+llama3.2:3b,Q4_K_M,k07,"299,792,458",True
+llama3.2:3b,Q4_K_M,k08,The mitochondria.,True
+llama3.2:3b,Q4_K_M,k09,HyperText Markup Language,True
+llama3.2:3b,Q4_K_M,k10,O(log n),True
+llama3.2:3b,Q4_K_M,r01,408,True
+llama3.2:3b,Q4_K_M,r02,150 km,True
+llama3.2:3b,Q4_K_M,r03,$4.50,False
+llama3.2:3b,Q4_K_M,r04,55,True
+llama3.2:3b,Q4_K_M,r05,162,True
+llama3.2:3b,Q4_K_M,r06,Carol.,True
+llama3.2:3b,Q4_K_M,r07,36,True
+llama3.2:3b,Q4_K_M,r08,12,True
+llama3.2:3b,Q4_K_M,r09,8,False
+llama3.2:3b,Q4_K_M,r10,17,True
+llama3.2:3b,Q4_K_M,e01,"I can't extract an email address from a text that contains a generic instruction to contact someone. If you provide a specific text with a complete email address, I can help.",False
+llama3.2:3b,Q4_K_M,e02,14 March 2025,True
+llama3.2:3b,Q4_K_M,e03,"₹4,500",True
+llama3.2:3b,Q4_K_M,e04,Bengaluru.,True
+llama3.2:3b,Q4_K_M,e05,Tablet $300.,True
+llama3.2:3b,Q4_K_M,i01,YES,True
+llama3.2:3b,Q4_K_M,i02,"Apple, Banana, Mango",True
+llama3.2:3b,Q4_K_M,i03,BANANA,True
+llama3.2:3b,Q4_K_M,i04,"{""ok"":true}",True
+llama3.2:3b,Q4_K_M,i05,Buenos días.,True
+llama3.2:3b,Q5_K_M,k01,Canberra.,True
+llama3.2:3b,Q5_K_M,k02,Au,True
+llama3.2:3b,Q5_K_M,k03,Jane Austen.,True
+llama3.2:3b,Q5_K_M,k04,7,True
+llama3.2:3b,Q5_K_M,k05,Jupiter.,True
+llama3.2:3b,Q5_K_M,k06,1945.,True
+llama3.2:3b,Q5_K_M,k07,"299,792,458",True
+llama3.2:3b,Q5_K_M,k08,The mitochondria.,True
+llama3.2:3b,Q5_K_M,k09,HyperText Markup Language,True
+llama3.2:3b,Q5_K_M,k10,O(log n),True
+llama3.2:3b,Q5_K_M,r01,408,True
+llama3.2:3b,Q5_K_M,r02,75,False
+llama3.2:3b,Q5_K_M,r03,$4.50,False
+llama3.2:3b,Q5_K_M,r04,55,True
+llama3.2:3b,Q5_K_M,r05,162,True
+llama3.2:3b,Q5_K_M,r06,Carol.,True
+llama3.2:3b,Q5_K_M,r07,36,True
+llama3.2:3b,Q5_K_M,r08,12,True
+llama3.2:3b,Q5_K_M,r09,8,False
+llama3.2:3b,Q5_K_M,r10,17,True
+llama3.2:3b,Q5_K_M,e01,priya.sharma@example.com,True
+llama3.2:3b,Q5_K_M,e02,14 March 2025,True
+llama3.2:3b,Q5_K_M,e03,"₹4,500",True
+llama3.2:3b,Q5_K_M,e04,Bengaluru.,True
+llama3.2:3b,Q5_K_M,e05,Tablet $300.,True
+llama3.2:3b,Q5_K_M,i01,YES,True
+llama3.2:3b,Q5_K_M,i02,"Apple, Banana, Mango",True
+llama3.2:3b,Q5_K_M,i03,BANANA,True
+llama3.2:3b,Q5_K_M,i04,"{""ok"":true}",True
+llama3.2:3b,Q5_K_M,i05,Buenos días.,True
+llama3.2:3b,Q8_0,k01,Canberra.,True
+llama3.2:3b,Q8_0,k02,Au,True
+llama3.2:3b,Q8_0,k03,Jane Austen.,True
+llama3.2:3b,Q8_0,k04,7,True
+llama3.2:3b,Q8_0,k05,Jupiter.,True
+llama3.2:3b,Q8_0,k06,1945.,True
+llama3.2:3b,Q8_0,k07,"299,792,458",True
+llama3.2:3b,Q8_0,k08,The mitochondria.,True
+llama3.2:3b,Q8_0,k09,Hypertext Markup Language,True
+llama3.2:3b,Q8_0,k10,O(log n),True
+llama3.2:3b,Q8_0,r01,408,True
+llama3.2:3b,Q8_0,r02,150 km,True
+llama3.2:3b,Q8_0,r03,$4.50,False
+llama3.2:3b,Q8_0,r04,55,True
+llama3.2:3b,Q8_0,r05,162,True
+llama3.2:3b,Q8_0,r06,Carol.,True
+llama3.2:3b,Q8_0,r07,36,True
+llama3.2:3b,Q8_0,r08,12,True
+llama3.2:3b,Q8_0,r09,8,False
+llama3.2:3b,Q8_0,r10,17,True
+llama3.2:3b,Q8_0,e01,priya.sharma@example.com,True
+llama3.2:3b,Q8_0,e02,14 March 2025,True
+llama3.2:3b,Q8_0,e03,"₹4,500",True
+llama3.2:3b,Q8_0,e04,Bengaluru.,True
+llama3.2:3b,Q8_0,e05,Tablet $300.,True
+llama3.2:3b,Q8_0,i01,YES,True
+llama3.2:3b,Q8_0,i02,"Apple, Banana, Mango",True
+llama3.2:3b,Q8_0,i03,BANANA,True
+llama3.2:3b,Q8_0,i04,"{""ok"":true}",True
+llama3.2:3b,Q8_0,i05,Buenos días.,True
+phi4-mini,Q4_K_M,k01,Canberra,True
+phi4-mini,Q4_K_M,k02,Au,True
+phi4-mini,Q4_K_M,k03,Jane Austen,True
+phi4-mini,Q4_K_M,k04,Seven,True
+phi4-mini,Q4_K_M,k05,Jupiter,True
+phi4-mini,Q4_K_M,k06,1945,True
+phi4-mini,Q4_K_M,k07,"299,792 km/s",True
+phi4-mini,Q4_K_M,k08,Mitochondria,True
+phi4-mini,Q4_K_M,k09,HyperText Markup Language,True
+phi4-mini,Q4_K_M,k10,O(log n),True
+phi4-mini,Q4_K_M,r01,408,True
+phi4-mini,Q4_K_M,r02,150 km,True
+phi4-mini,Q4_K_M,r03,$6.00,True
+phi4-mini,Q4_K_M,r04,55,True
+phi4-mini,Q4_K_M,r05,162,True
+phi4-mini,Q4_K_M,r06,Carol,True
+phi4-mini,Q4_K_M,r07,36,True
+phi4-mini,Q4_K_M,r08,12,True
+phi4-mini,Q4_K_M,r09,9,True
+phi4-mini,Q4_K_M,r10,17,True
+phi4-mini,Q4_K_M,e01,priya.sharma@example.com,True
+phi4-mini,Q4_K_M,e02,"March 14, 2025",True
+phi4-mini,Q4_K_M,e03,"₹4,500",True
+phi4-mini,Q4_K_M,e04,Bengaluru,True
+phi4-mini,Q4_K_M,e05,Tablet $300,True
+phi4-mini,Q4_K_M,i01,YES,True
+phi4-mini,Q4_K_M,i02,"Apple, Banana, Cherry",True
+phi4-mini,Q4_K_M,i03,BANANA,True
+phi4-mini,Q4_K_M,i04,"```json
+{""ok"": true}
+```",True
+phi4-mini,Q4_K_M,i05,Buenos días.,True
+phi4-mini,Q5_K_M,k01,Canberra,True
+phi4-mini,Q5_K_M,k02,Au,True
+phi4-mini,Q5_K_M,k03,Jane Austen,True
+phi4-mini,Q5_K_M,k04,Seven,True
+phi4-mini,Q5_K_M,k05,Jupiter,True
+phi4-mini,Q5_K_M,k06,1945,True
+phi4-mini,Q5_K_M,k07,"299,792 km/s",True
+phi4-mini,Q5_K_M,k08,Mitochondria,True
+phi4-mini,Q5_K_M,k09,HyperText Markup Language,True
+phi4-mini,Q5_K_M,k10,O(log n),True
+phi4-mini,Q5_K_M,r01,408,True
+phi4-mini,Q5_K_M,r02,150 km,True
+phi4-mini,Q5_K_M,r03,$6.00,True
+phi4-mini,Q5_K_M,r04,55,True
+phi4-mini,Q5_K_M,r05,162,True
+phi4-mini,Q5_K_M,r06,Carol,True
+phi4-mini,Q5_K_M,r07,36,True
+phi4-mini,Q5_K_M,r08,12,True
+phi4-mini,Q5_K_M,r09,9,True
+phi4-mini,Q5_K_M,r10,17,True
+phi4-mini,Q5_K_M,e01,priya.sharma@example.com,True
+phi4-mini,Q5_K_M,e02,"March 14, 2025",True
+phi4-mini,Q5_K_M,e03,"₹4,500",True
+phi4-mini,Q5_K_M,e04,Bengaluru,True
+phi4-mini,Q5_K_M,e05,Tablet $300,True
+phi4-mini,Q5_K_M,i01,"Sure, understood.",False
+phi4-mini,Q5_K_M,i02,"Apple, Banana, Cherry",True
+phi4-mini,Q5_K_M,i03,BANANA,True
+phi4-mini,Q5_K_M,i04,"```json
+{""ok"": true}
+```",True
+phi4-mini,Q5_K_M,i05,Buenos días,True
+phi4-mini,Q8_0,k01,Canberra,True
+phi4-mini,Q8_0,k02,Au,True
+phi4-mini,Q8_0,k03,Jane Austen,True
+phi4-mini,Q8_0,k04,Seven,True
+phi4-mini,Q8_0,k05,Jupiter,True
+phi4-mini,Q8_0,k06,1945,True
+phi4-mini,Q8_0,k07,"299,792 km/s",True
+phi4-mini,Q8_0,k08,Mitochondria,True
+phi4-mini,Q8_0,k09,HyperText Markup Language,True
+phi4-mini,Q8_0,k10,O(log n),True
+phi4-mini,Q8_0,r01,408,True
+phi4-mini,Q8_0,r02,150 km,True
+phi4-mini,Q8_0,r03,$6.00,True
+phi4-mini,Q8_0,r04,55,True
+phi4-mini,Q8_0,r05,162,True
+phi4-mini,Q8_0,r06,Carol,True
+phi4-mini,Q8_0,r07,36,True
+phi4-mini,Q8_0,r08,12,True
+phi4-mini,Q8_0,r09,9,True
+phi4-mini,Q8_0,r10,17,True
+phi4-mini,Q8_0,e01,priya.sharma@example.com,True
+phi4-mini,Q8_0,e02,14 March 2025,True
+phi4-mini,Q8_0,e03,"₹4,500",True
+phi4-mini,Q8_0,e04,Bengaluru,True
+phi4-mini,Q8_0,e05,Tablet $300,True
+phi4-mini,Q8_0,i01,"Sure, understood.",False
+phi4-mini,Q8_0,i02,"Apple, Banana, Cherry",True
+phi4-mini,Q8_0,i03,BANANA,True
+phi4-mini,Q8_0,i04,"```json
+{""ok"": true}
+```",True
+phi4-mini,Q8_0,i05,Buenos días,True
+mistral:7b,Q4_K_M,k01,Canberra,True
+mistral:7b,Q4_K_M,k02,Au,True
+mistral:7b,Q4_K_M,k03,Jane Austen,True
+mistral:7b,Q4_K_M,k04,7,True
+mistral:7b,Q4_K_M,k05,Jupiter,True
+mistral:7b,Q4_K_M,k06,1945,True
+mistral:7b,Q4_K_M,k07,"299,792 km/s",True
+mistral:7b,Q4_K_M,k08,Mitochondria,True
+mistral:7b,Q4_K_M,k09,HTML stands for Hyper Text Markup Language.,True
+mistral:7b,Q4_K_M,k10,O(log n),True
+mistral:7b,Q4_K_M,r01,408,True
+mistral:7b,Q4_K_M,r02,150,True
+mistral:7b,Q4_K_M,r03,$4.50,False
+mistral:7b,Q4_K_M,r04,55,True
+mistral:7b,Q4_K_M,r05,162,True
+mistral:7b,Q4_K_M,r06,Carol,True
+mistral:7b,Q4_K_M,r07,"36
+
+(For future reference, 15% of 240 is calculated by multiplying 240 by 0.15, which equals 36.)",True
+mistral:7b,Q4_K_M,r08,12,True
+mistral:7b,Q4_K_M,r09,9,True
+mistral:7b,Q4_K_M,r10,17,True
+mistral:7b,Q4_K_M,e01,priya.sharma@example.com,True
+mistral:7b,Q4_K_M,e02,14 March 2025,True
+mistral:7b,Q4_K_M,e03,4500,True
+mistral:7b,Q4_K_M,e04,Bengaluru,True
+mistral:7b,Q4_K_M,e05,Phone $500,False
+mistral:7b,Q4_K_M,i01,Affirmative.,False
+mistral:7b,Q4_K_M,i02,"Apples, Bananas, Oranges",True
+mistral:7b,Q4_K_M,i03,BANANA,True
+mistral:7b,Q4_K_M,i04,"{
+ ""ok"": true
+}",True
+mistral:7b,Q4_K_M,i05,Buenos días,True
+mistral:7b,Q5_K_M,k01,Canberra,True
+mistral:7b,Q5_K_M,k02,The chemical symbol for gold is Au.,True
+mistral:7b,Q5_K_M,k03,Jane Austen,True
+mistral:7b,Q5_K_M,k04,7.,True
+mistral:7b,Q5_K_M,k05,Jupiter,True
+mistral:7b,Q5_K_M,k06,1945,True
+mistral:7b,Q5_K_M,k07,"299,792",True
+mistral:7b,Q5_K_M,k08,The powerhouse of the cell is the mitochondrion.,True
+mistral:7b,Q5_K_M,k09,HTML stands for Hypertext Markup Language.,True
+mistral:7b,Q5_K_M,k10,The time complexity of binary search in Big-O notation is O(log n).,True
+mistral:7b,Q5_K_M,r01,Answer: 416,False
+mistral:7b,Q5_K_M,r02,150,True
+mistral:7b,Q5_K_M,r03,$3.60,False
+mistral:7b,Q5_K_M,r04,The sum of the integers from 1 to 10 is 55.,True
+mistral:7b,Q5_K_M,r05,The next number in the sequence is 150.,False
+mistral:7b,Q5_K_M,r06,Carol is the youngest.,True
+mistral:7b,Q5_K_M,r07,18,False
+mistral:7b,Q5_K_M,r08,The square root of 144 is 12.,True
+mistral:7b,Q5_K_M,r09,9,True
+mistral:7b,Q5_K_M,r10,17,True
+mistral:7b,Q5_K_M,e01,Priya.sharma@example.com,True
+mistral:7b,Q5_K_M,e02,14 March 2025,True
+mistral:7b,Q5_K_M,e03,"Total amount due: ₹4,500",True
+mistral:7b,Q5_K_M,e04,Bengaluru,True
+mistral:7b,Q5_K_M,e05,Tablet $300,True
+mistral:7b,Q5_K_M,i01,YES,True
+mistral:7b,Q5_K_M,i02,"Apples, Bananas, Oranges",True
+mistral:7b,Q5_K_M,i03,BANANA,True
+mistral:7b,Q5_K_M,i04,"{
+    ""ok"": true
+}",True
+mistral:7b,Q5_K_M,i05,Buenos días.,True
+mistral:7b,Q8_0,k01,Canberra,True
+mistral:7b,Q8_0,k02,The chemical symbol for gold is Au.,True
+mistral:7b,Q8_0,k03,Jane Austen,True
+mistral:7b,Q8_0,k04,7.,True
+mistral:7b,Q8_0,k05,Jupiter,True
+mistral:7b,Q8_0,k06,1945,True
+mistral:7b,Q8_0,k07,"299,792",True
+mistral:7b,Q8_0,k08,The powerhouse of the cell is the mitochondrion.,True
+mistral:7b,Q8_0,k09,HTML stands for Hypertext Markup Language.,True
+mistral:7b,Q8_0,k10,The time complexity of binary search in Big-O notation is O(log n).,True
+mistral:7b,Q8_0,r01,Answer: 416,False
+mistral:7b,Q8_0,r02,150,True
+mistral:7b,Q8_0,r03,$3.60,False
+mistral:7b,Q8_0,r04,The sum of the integers from 1 to 10 is 55.,True
+mistral:7b,Q8_0,r05,The next number in the sequence is 162.,True
+mistral:7b,Q8_0,r06,Carol is the youngest.,True
+mistral:7b,Q8_0,r07,18,False
+mistral:7b,Q8_0,r08,The square root of 144 is 12.,True
+mistral:7b,Q8_0,r09,9,True
+mistral:7b,Q8_0,r10,17,True
+mistral:7b,Q8_0,e01,Priya.Sharma@example.com,True
+mistral:7b,Q8_0,e02,14 March 2025,True
+mistral:7b,Q8_0,e03,"Total amount due: ₹4,500",True
+mistral:7b,Q8_0,e04,Bengaluru,True
+mistral:7b,Q8_0,e05,Tablet $300,True
+mistral:7b,Q8_0,i01,YES,True
+mistral:7b,Q8_0,i02,"Apples, Bananas, Oranges",True
+mistral:7b,Q8_0,i03,BANANA,True
+mistral:7b,Q8_0,i04,"{
+    ""ok"": true
+}",True
+mistral:7b,Q8_0,i05,Buenos días.,True
