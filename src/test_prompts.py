@@ -10,7 +10,7 @@ PROMPTS = [
     {"id": "k06", "cat": "knowledge", "q": "In which year did World War II end?" + S, "pat": r"1945"},
     {"id": "k07", "cat": "knowledge", "q": "What is the approximate speed of light in km/s?" + S, "pat": r"299,?79\d|300,?000"},
     {"id": "k08", "cat": "knowledge", "q": "What is the powerhouse of the cell?" + S, "pat": r"mitochondri"},
-    {"id": "k09", "cat": "knowledge", "q": "What does HTML stand for?" + S, "pat": r"hypertext markup language"},
+    {"id": "k09", "cat": "knowledge", "q": "What does HTML stand for?" + S, "pat": r"hyper\s?text markup language"},
     {"id": "k10", "cat": "knowledge", "q": "What is the time complexity of binary search in Big-O notation?" + S, "pat": r"log"},
     # reasoning / math
     {"id": "r01", "cat": "reasoning", "q": "What is 17 × 24?" + S, "pat": r"\b408\b"},
@@ -25,7 +25,7 @@ PROMPTS = [
     {"id": "r10", "cat": "reasoning", "q": "What is the next prime number after 13?" + S, "pat": r"\b17\b"},
     # extraction
     {"id": "e01", "cat": "extraction", "q": "Extract the email address from this text: 'Contact Priya at priya.sharma@example.com by Friday.'" + S, "pat": r"priya\.sharma@example\.com"},
-    {"id": "e02", "cat": "extraction", "q": "Extract the date from this text: 'The meeting was moved to 14 March 2025 at 3pm.'" + S, "pat": r"14 March 2025"},
+    {"id": "e02", "cat": "extraction", "q": "Extract the date from this text: 'The meeting was moved to 14 March 2025 at 3pm.'" + S, "pat": r"14 March 2025|March 14,? 2025"},
     {"id": "e03", "cat": "extraction", "q": "An invoice says: 'Total due: ₹4,500 by June 3.' What is the total amount due?" + S, "pat": r"4,?500"},
     {"id": "e04", "cat": "extraction", "q": "Rohan moved from Pune to Bengaluru last year. Which city does he live in now?" + S, "pat": r"bengaluru"},
     {"id": "e05", "cat": "extraction", "q": "Which is the cheapest: Laptop $900, Phone $500, Tablet $300?" + S, "pat": r"tablet"},
@@ -38,5 +38,6 @@ PROMPTS = [
 ]
 
 FILLER = "The quarterly report discusses routine operational matters and logistics. " * 100
-LONG_PROMPT = (FILLER + "The secret code is PINEAPPLE-42. " + FILLER
-               + "\nWhat is the secret code? Reply with only the code.")
+def make_long_prompt(n):
+    return (f"Document #{n}.\n" + FILLER + "The secret code is PINEAPPLE-42. "
+            + FILLER + "\nWhat is the secret code? Reply with only the code.")

@@ -2,7 +2,7 @@ import re
 import time
 import ollama
 import pandas as pd
-from test_prompts import PROMPTS, LONG_PROMPT
+from test_prompts import PROMPTS, make_long_prompt
 
 MODELS = ["llama3.2:3b", "phi4-mini", "mistral:7b"]
 LONG_RUNS = 3
@@ -51,7 +51,7 @@ for model in MODELS:
         rows.append(r)
         print(p["id"], "OK " if r["correct"] else "BAD", r["response"][:50])
     for i in range(LONG_RUNS):
-        r = run_once(model, LONG_PROMPT)
+        r = run_once(model, make_long_prompt(i))
         r["correct"] = "PINEAPPLE-42" in r["response"]
         r.update({"model": model, "id": f"long{i+1}", "cat": "long_context"})
         rows.append(r)
