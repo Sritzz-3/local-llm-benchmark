@@ -1,0 +1,1375 @@
+model,mode,temp,ticket,run,status,output
+llama3.2:3b,enforced,0.0,"I was charged twice for my subscription this month, please refund one.",1,ok_first_try,"{""category"": ""billing"", ""urgency"": 3, ""summary"": ""Duplicate charge"", ""needs_human"": true}"
+llama3.2:3b,enforced,0.0,"I was charged twice for my subscription this month, please refund one.",2,ok_first_try,"{""category"": ""billing"", ""urgency"": 3, ""summary"": ""Duplicate charge"", ""needs_human"": true}"
+llama3.2:3b,enforced,0.0,"I was charged twice for my subscription this month, please refund one.",3,ok_first_try,"{""category"": ""billing"", ""urgency"": 3, ""summary"": ""Duplicate charge"", ""needs_human"": true}"
+llama3.2:3b,enforced,0.0,The app crashes every time I open the settings page on Android.,1,ok_first_try,"{""category"": ""technical"", ""urgency"": 4, ""summary"": ""App crashes on settings page"", ""needs_human"": true}"
+llama3.2:3b,enforced,0.0,The app crashes every time I open the settings page on Android.,2,ok_first_try,"{""category"": ""technical"", ""urgency"": 4, ""summary"": ""App crashes on settings page"", ""needs_human"": true}"
+llama3.2:3b,enforced,0.0,The app crashes every time I open the settings page on Android.,3,ok_first_try,"{""category"": ""technical"", ""urgency"": 4, ""summary"": ""App crashes on settings page"", ""needs_human"": true}"
+llama3.2:3b,enforced,0.0,I forgot my password and the reset email never arrives.,1,ok_first_try,"{""category"": ""technical"", ""urgency"": 4, ""summary"": ""Forgot password, reset email not received"", ""needs_human"": true}"
+llama3.2:3b,enforced,0.0,I forgot my password and the reset email never arrives.,2,ok_first_try,"{""category"": ""technical"", ""urgency"": 4, ""summary"": ""Forgot password, reset email not received"", ""needs_human"": true}"
+llama3.2:3b,enforced,0.0,I forgot my password and the reset email never arrives.,3,ok_first_try,"{""category"": ""technical"", ""urgency"": 4, ""summary"": ""Forgot password, reset email not received"", ""needs_human"": true}"
+llama3.2:3b,enforced,0.0,Do you offer a student discount?,1,ok_first_try,"{""category"": ""billing"", ""urgency"": 2, ""summary"": ""Student discount inquiry"", ""needs_human"": true}"
+llama3.2:3b,enforced,0.0,Do you offer a student discount?,2,ok_first_try,"{""category"": ""billing"", ""urgency"": 2, ""summary"": ""Student discount inquiry"", ""needs_human"": true}"
+llama3.2:3b,enforced,0.0,Do you offer a student discount?,3,ok_first_try,"{""category"": ""billing"", ""urgency"": 2, ""summary"": ""Student discount inquiry"", ""needs_human"": true}"
+llama3.2:3b,enforced,0.0,URGENT: our whole team cannot log in and we have a demo in 1 hour!,1,ok_first_try,"{""category"": ""technical"", ""urgency"": 5, ""summary"": ""Team unable to log in"", ""needs_human"": true}"
+llama3.2:3b,enforced,0.0,URGENT: our whole team cannot log in and we have a demo in 1 hour!,2,ok_first_try,"{""category"": ""technical"", ""urgency"": 5, ""summary"": ""Team unable to log in"", ""needs_human"": true}"
+llama3.2:3b,enforced,0.0,URGENT: our whole team cannot log in and we have a demo in 1 hour!,3,ok_first_try,"{""category"": ""technical"", ""urgency"": 5, ""summary"": ""Team unable to log in"", ""needs_human"": true}"
+llama3.2:3b,enforced,0.0,Please update the billing address on my invoice.,1,ok_first_try,"{""category"": ""billing"", ""urgency"": 2, ""summary"": ""Update billing address"", ""needs_human"": true}"
+llama3.2:3b,enforced,0.0,Please update the billing address on my invoice.,2,ok_first_try,"{""category"": ""billing"", ""urgency"": 2, ""summary"": ""Update billing address"", ""needs_human"": true}"
+llama3.2:3b,enforced,0.0,Please update the billing address on my invoice.,3,ok_first_try,"{""category"": ""billing"", ""urgency"": 2, ""summary"": ""Update billing address"", ""needs_human"": true}"
+llama3.2:3b,enforced,0.0,The export to CSV button does nothing when I click it.,1,ok_first_try,"{""category"": ""technical"", ""urgency"": 3, ""summary"": ""Export to CSV button not working"", ""needs_human"": true}"
+llama3.2:3b,enforced,0.0,The export to CSV button does nothing when I click it.,2,ok_first_try,"{""category"": ""technical"", ""urgency"": 3, ""summary"": ""Export to CSV button not working"", ""needs_human"": true}"
+llama3.2:3b,enforced,0.0,The export to CSV button does nothing when I click it.,3,ok_first_try,"{""category"": ""technical"", ""urgency"": 3, ""summary"": ""Export to CSV button not working"", ""needs_human"": true}"
+llama3.2:3b,enforced,0.0,I want to delete my account and all my data.,1,ok_first_try,"{""category"": ""account"", ""urgency"": 5, ""summary"": ""Delete account and data"", ""needs_human"": true}"
+llama3.2:3b,enforced,0.0,I want to delete my account and all my data.,2,ok_first_try,"{""category"": ""account"", ""urgency"": 5, ""summary"": ""Delete account and data"", ""needs_human"": true}"
+llama3.2:3b,enforced,0.0,I want to delete my account and all my data.,3,ok_first_try,"{""category"": ""account"", ""urgency"": 5, ""summary"": ""Delete account and data"", ""needs_human"": true}"
+llama3.2:3b,enforced,0.7,"I was charged twice for my subscription this month, please refund one.",1,ok_first_try,"{""category"": ""billing"", ""urgency"": 3, ""summary"": ""Double charge"", ""needs_human"": true}"
+llama3.2:3b,enforced,0.7,"I was charged twice for my subscription this month, please refund one.",2,ok_first_try,"{""category"": ""billing"", ""urgency"": 4, ""summary"": ""Duplicate Subscription Charge"", ""needs_human"": true}"
+llama3.2:3b,enforced,0.7,"I was charged twice for my subscription this month, please refund one.",3,ok_first_try,"{""category"": ""billing"", ""urgency"": 3, ""summary"": ""Duplicate subscription charge"", ""needs_human"": true}"
+llama3.2:3b,enforced,0.7,The app crashes every time I open the settings page on Android.,1,ok_first_try,"{""category"":""technical"",""urgency"":3,""summary"":""App crashes on Android settings page"",""needs_human"":true}"
+llama3.2:3b,enforced,0.7,The app crashes every time I open the settings page on Android.,2,ok_first_try,"{""category"": ""technical"", ""urgency"": 4, ""summary"": ""App crashes when opening settings page on Android"", ""needs_human"": true}"
+llama3.2:3b,enforced,0.7,The app crashes every time I open the settings page on Android.,3,ok_first_try,"{""category"": ""technical"", ""urgency"": 5, ""summary"": ""App crashes on settings page Android"", ""needs_human"": true}"
+llama3.2:3b,enforced,0.7,I forgot my password and the reset email never arrives.,1,ok_first_try,"{
+  ""category"": ""account"",
+  ""urgency"": 3,
+  ""summary"": ""Reset email not received"",
+  ""needs_human"": true
+}"
+llama3.2:3b,enforced,0.7,I forgot my password and the reset email never arrives.,2,ok_first_try,"{""category"": ""account"", ""urgency"": 3, ""summary"": ""Forgot password, reset email not received"", ""needs_human"": true}"
+llama3.2:3b,enforced,0.7,I forgot my password and the reset email never arrives.,3,ok_first_try,"{
+  ""category"": ""account"",
+  ""urgency"": 4,
+  ""summary"": ""Forgot password and reset email not received"",
+  ""needs_human"": true
+}"
+llama3.2:3b,enforced,0.7,Do you offer a student discount?,1,ok_first_try,"{""category"": ""other"", ""urgency"": 2, ""summary"": ""Student discount inquiry"", ""needs_human"": true}"
+llama3.2:3b,enforced,0.7,Do you offer a student discount?,2,ok_first_try,"{
+  ""category"": ""other"",
+  ""urgency"": 2,
+  ""summary"": ""Student discount inquiry"",
+  ""needs_human"": true
+}"
+llama3.2:3b,enforced,0.7,Do you offer a student discount?,3,ok_first_try,"{""category"": ""account"", ""urgency"": 2, ""summary"": ""Student discount inquiry"", ""needs_human"": true}"
+llama3.2:3b,enforced,0.7,URGENT: our whole team cannot log in and we have a demo in 1 hour!,1,ok_first_try,"{""category"": ""technical"", ""urgency"": 5, ""summary"": ""Team log-in issue"", ""needs_human"": true}"
+llama3.2:3b,enforced,0.7,URGENT: our whole team cannot log in and we have a demo in 1 hour!,2,ok_first_try,"{""category"": ""technical"", ""urgency"": 5, ""summary"": ""Team unable to log in"", ""needs_human"": true}"
+llama3.2:3b,enforced,0.7,URGENT: our whole team cannot log in and we have a demo in 1 hour!,3,ok_first_try,"{""category"": ""technical"", ""urgency"": 5, ""summary"": ""Team login issue"", ""needs_human"": true}"
+llama3.2:3b,enforced,0.7,Please update the billing address on my invoice.,1,ok_first_try,"{""category"": ""billing"", ""urgency"": 2, ""summary"": ""Update billing address"", ""needs_human"": true}"
+llama3.2:3b,enforced,0.7,Please update the billing address on my invoice.,2,ok_first_try,"{
+  ""category"": ""billing"",
+  ""urgency"": 3,
+  ""summary"": ""Update billing address"",
+  ""needs_human"": true
+}"
+llama3.2:3b,enforced,0.7,Please update the billing address on my invoice.,3,ok_first_try,"{
+  ""category"": ""billing"",
+  ""urgency"": 2,
+  ""summary"": ""Update billing address on invoice"",
+  ""needs_human"": false
+}"
+llama3.2:3b,enforced,0.7,The export to CSV button does nothing when I click it.,1,ok_first_try,"{""category"": ""technical"", ""urgency"": 3, ""summary"": ""Export to CSV button not functioning"", ""needs_human"": true}"
+llama3.2:3b,enforced,0.7,The export to CSV button does nothing when I click it.,2,ok_first_try,"{""category"": ""technical"", ""urgency"": 3, ""summary"": ""Export to CSV button not functioning"", ""needs_human"": true}"
+llama3.2:3b,enforced,0.7,The export to CSV button does nothing when I click it.,3,ok_first_try,"{""category"": ""technical"", ""urgency"": 3, ""summary"": ""Export to CSV button not working"", ""needs_human"": true}"
+llama3.2:3b,enforced,0.7,I want to delete my account and all my data.,1,ok_first_try,"{""category"": ""account"", ""urgency"": 5, ""summary"": ""Account deletion request"", ""needs_human"": false}"
+llama3.2:3b,enforced,0.7,I want to delete my account and all my data.,2,ok_first_try,"{""category"": ""account"", ""urgency"": 5, ""summary"": ""Delete account and data"", ""needs_human"": true}"
+llama3.2:3b,enforced,0.7,I want to delete my account and all my data.,3,ok_first_try,"{""category"": ""account"", ""urgency"": 5, ""summary"": ""Delete account and data"", ""needs_human"": true}"
+llama3.2:3b,prompt_only,0.0,"I was charged twice for my subscription this month, please refund one.",1,ok_first_try,"{""category"": ""billing"", ""urgency"": 3, ""summary"": ""Duplicate charge"", ""needs_human"": true}"
+llama3.2:3b,prompt_only,0.0,"I was charged twice for my subscription this month, please refund one.",2,ok_first_try,"{""category"": ""billing"", ""urgency"": 3, ""summary"": ""Duplicate charge"", ""needs_human"": true}"
+llama3.2:3b,prompt_only,0.0,"I was charged twice for my subscription this month, please refund one.",3,ok_first_try,"{""category"": ""billing"", ""urgency"": 3, ""summary"": ""Duplicate charge"", ""needs_human"": true}"
+llama3.2:3b,prompt_only,0.0,The app crashes every time I open the settings page on Android.,1,ok_first_try,"{""category"": ""technical"", ""urgency"": 4, ""summary"": ""App crashes on settings page"", ""needs_human"": true}"
+llama3.2:3b,prompt_only,0.0,The app crashes every time I open the settings page on Android.,2,ok_first_try,"{""category"": ""technical"", ""urgency"": 4, ""summary"": ""App crashes on settings page"", ""needs_human"": true}"
+llama3.2:3b,prompt_only,0.0,The app crashes every time I open the settings page on Android.,3,ok_first_try,"{""category"": ""technical"", ""urgency"": 4, ""summary"": ""App crashes on settings page"", ""needs_human"": true}"
+llama3.2:3b,prompt_only,0.0,I forgot my password and the reset email never arrives.,1,ok_first_try,"{""category"": ""technical"", ""urgency"": 4, ""summary"": ""Forgot password, reset email not received"", ""needs_human"": true}"
+llama3.2:3b,prompt_only,0.0,I forgot my password and the reset email never arrives.,2,ok_first_try,"{""category"": ""technical"", ""urgency"": 4, ""summary"": ""Forgot password, reset email not received"", ""needs_human"": true}"
+llama3.2:3b,prompt_only,0.0,I forgot my password and the reset email never arrives.,3,ok_first_try,"{""category"": ""technical"", ""urgency"": 4, ""summary"": ""Forgot password, reset email not received"", ""needs_human"": true}"
+llama3.2:3b,prompt_only,0.0,Do you offer a student discount?,1,ok_first_try,"{""category"": ""billing"", ""urgency"": 2, ""summary"": ""Student discount inquiry"", ""needs_human"": true}"
+llama3.2:3b,prompt_only,0.0,Do you offer a student discount?,2,ok_first_try,"{""category"": ""billing"", ""urgency"": 2, ""summary"": ""Student discount inquiry"", ""needs_human"": true}"
+llama3.2:3b,prompt_only,0.0,Do you offer a student discount?,3,ok_first_try,"{""category"": ""billing"", ""urgency"": 2, ""summary"": ""Student discount inquiry"", ""needs_human"": true}"
+llama3.2:3b,prompt_only,0.0,URGENT: our whole team cannot log in and we have a demo in 1 hour!,1,ok_first_try,"{""category"": ""technical"", ""urgency"": 5, ""summary"": ""Team unable to log in"", ""needs_human"": true}"
+llama3.2:3b,prompt_only,0.0,URGENT: our whole team cannot log in and we have a demo in 1 hour!,2,ok_first_try,"{""category"": ""technical"", ""urgency"": 5, ""summary"": ""Team unable to log in"", ""needs_human"": true}"
+llama3.2:3b,prompt_only,0.0,URGENT: our whole team cannot log in and we have a demo in 1 hour!,3,ok_first_try,"{""category"": ""technical"", ""urgency"": 5, ""summary"": ""Team unable to log in"", ""needs_human"": true}"
+llama3.2:3b,prompt_only,0.0,Please update the billing address on my invoice.,1,ok_first_try,"{""category"": ""billing"", ""urgency"": 2, ""summary"": ""Update billing address"", ""needs_human"": true}"
+llama3.2:3b,prompt_only,0.0,Please update the billing address on my invoice.,2,ok_first_try,"{""category"": ""billing"", ""urgency"": 2, ""summary"": ""Update billing address"", ""needs_human"": true}"
+llama3.2:3b,prompt_only,0.0,Please update the billing address on my invoice.,3,ok_first_try,"{""category"": ""billing"", ""urgency"": 2, ""summary"": ""Update billing address"", ""needs_human"": true}"
+llama3.2:3b,prompt_only,0.0,The export to CSV button does nothing when I click it.,1,ok_first_try,"{""category"": ""technical"", ""urgency"": 3, ""summary"": ""Export to CSV button not working"", ""needs_human"": true}"
+llama3.2:3b,prompt_only,0.0,The export to CSV button does nothing when I click it.,2,ok_first_try,"{""category"": ""technical"", ""urgency"": 3, ""summary"": ""Export to CSV button not working"", ""needs_human"": true}"
+llama3.2:3b,prompt_only,0.0,The export to CSV button does nothing when I click it.,3,ok_first_try,"{""category"": ""technical"", ""urgency"": 3, ""summary"": ""Export to CSV button not working"", ""needs_human"": true}"
+llama3.2:3b,prompt_only,0.0,I want to delete my account and all my data.,1,ok_first_try,"{""category"": ""account"", ""urgency"": 5, ""summary"": ""Delete account and data"", ""needs_human"": true}"
+llama3.2:3b,prompt_only,0.0,I want to delete my account and all my data.,2,ok_first_try,"{""category"": ""account"", ""urgency"": 5, ""summary"": ""Delete account and data"", ""needs_human"": true}"
+llama3.2:3b,prompt_only,0.0,I want to delete my account and all my data.,3,ok_first_try,"{""category"": ""account"", ""urgency"": 5, ""summary"": ""Delete account and data"", ""needs_human"": true}"
+llama3.2:3b,prompt_only,0.7,"I was charged twice for my subscription this month, please refund one.",1,ok_first_try,"{""category"": ""billing"", ""urgency"": 2, ""summary"": ""Duplicate subscription charge"", ""needs_human"": true}"
+llama3.2:3b,prompt_only,0.7,"I was charged twice for my subscription this month, please refund one.",2,ok_first_try,"{""category"": ""billing"", ""urgency"": 3, ""summary"": ""Duplicate subscription charge"", ""needs_human"": true}"
+llama3.2:3b,prompt_only,0.7,"I was charged twice for my subscription this month, please refund one.",3,ok_first_try,"{
+  ""category"": ""billing"",
+  ""urgency"": 2,
+  ""summary"": ""Duplicate subscription charge"",
+  ""needs_human"": true
+}"
+llama3.2:3b,prompt_only,0.7,The app crashes every time I open the settings page on Android.,1,ok_first_try,"{""category"": ""technical"", ""urgency"": 4, ""summary"": ""App crashes on Android settings page"", ""needs_human"": true}"
+llama3.2:3b,prompt_only,0.7,The app crashes every time I open the settings page on Android.,2,ok_first_try,"{""category"": ""technical"", ""urgency"": 3, ""summary"": ""App crashes on settings page"", ""needs_human"": true}"
+llama3.2:3b,prompt_only,0.7,The app crashes every time I open the settings page on Android.,3,ok_first_try,"{""category"": ""technical"", ""urgency"": 3, ""summary"": ""App crashes on settings page Android"", ""needs_human"": true}"
+llama3.2:3b,prompt_only,0.7,I forgot my password and the reset email never arrives.,1,ok_first_try,"{""category"": ""technical"", ""urgency"": 4, ""summary"": ""reset email not received"", ""needs_human"": true}"
+llama3.2:3b,prompt_only,0.7,I forgot my password and the reset email never arrives.,2,ok_first_try,"{
+  ""category"": ""account"",
+  ""urgency"": 4,
+  ""summary"": ""Forgot password reset email not received"",
+  ""needs_human"": true
+}"
+llama3.2:3b,prompt_only,0.7,I forgot my password and the reset email never arrives.,3,ok_first_try,"{""category"": ""technical"", ""urgency"": 4, ""summary"": ""Reset email not received"", ""needs_human"": true}"
+llama3.2:3b,prompt_only,0.7,Do you offer a student discount?,1,ok_first_try,"{""category"": ""account"", ""urgency"": 2, ""summary"": ""Student discount inquiry"", ""needs_human"": true}"
+llama3.2:3b,prompt_only,0.7,Do you offer a student discount?,2,ok_first_try,"{""category"": ""other"", ""urgency"": 1, ""summary"": ""student discount inquiry"", ""needs_human"": true}"
+llama3.2:3b,prompt_only,0.7,Do you offer a student discount?,3,ok_first_try,"{""category"": ""billing"", ""urgency"": 2, ""summary"": ""Student discount inquiry"", ""needs_human"": true}"
+llama3.2:3b,prompt_only,0.7,URGENT: our whole team cannot log in and we have a demo in 1 hour!,1,ok_first_try,"{""category"": ""technical"", ""urgency"": 5, ""summary"": ""Team unable to log in for demo"", ""needs_human"": true}"
+llama3.2:3b,prompt_only,0.7,URGENT: our whole team cannot log in and we have a demo in 1 hour!,2,ok_first_try,"{""category"": ""technical"", ""urgency"": 5, ""summary"": ""Team unable to log in for demo"", ""needs_human"": true}"
+llama3.2:3b,prompt_only,0.7,URGENT: our whole team cannot log in and we have a demo in 1 hour!,3,ok_first_try,"{""category"": ""technical"", ""urgency"": 5, ""summary"": ""Team unable to log in for demo"", ""needs_human"": true}"
+llama3.2:3b,prompt_only,0.7,Please update the billing address on my invoice.,1,ok_first_try,"{""category"": ""billing"", ""urgency"": 2, ""summary"": ""Update billing address"", ""needs_human"": false}"
+llama3.2:3b,prompt_only,0.7,Please update the billing address on my invoice.,2,ok_first_try,"{""category"": ""billing"", ""urgency"": 2, ""summary"": ""Update billing address on invoice"", ""needs_human"": true}"
+llama3.2:3b,prompt_only,0.7,Please update the billing address on my invoice.,3,ok_first_try,"{
+  ""category"": ""billing"",
+  ""urgency"": 2,
+  ""summary"": ""Update billing address on invoice"",
+  ""needs_human"": true
+}"
+llama3.2:3b,prompt_only,0.7,The export to CSV button does nothing when I click it.,1,ok_first_try,"{""category"": ""technical"", ""urgency"": 3, ""summary"": ""Export to CSV button not working"", ""needs_human"": true}"
+llama3.2:3b,prompt_only,0.7,The export to CSV button does nothing when I click it.,2,ok_first_try,"{""category"": ""technical"", ""urgency"": 3, ""summary"": ""Export to CSV button not working"", ""needs_human"": true}"
+llama3.2:3b,prompt_only,0.7,The export to CSV button does nothing when I click it.,3,ok_first_try,"{
+  ""category"": ""technical"",
+  ""urgency"": 3,
+  ""summary"": ""Export to CSV button not working"",
+  ""needs_human"": true
+}"
+llama3.2:3b,prompt_only,0.7,I want to delete my account and all my data.,1,ok_first_try,"{""category"": ""account"", ""urgency"": 5, ""summary"": ""Delete account and data"", ""needs_human"": true}"
+llama3.2:3b,prompt_only,0.7,I want to delete my account and all my data.,2,ok_first_try,"{""category"": ""account"", ""urgency"": 5, ""summary"": ""Delete account and data"", ""needs_human"": true}"
+llama3.2:3b,prompt_only,0.7,I want to delete my account and all my data.,3,ok_first_try,"{""category"": ""account"", ""urgency"": 1, ""summary"": ""Delete account and data"", ""needs_human"": false}"
+phi4-mini,enforced,0.0,"I was charged twice for my subscription this month, please refund one.",1,ok_first_try,"{
+  ""category"": ""billing"",
+  ""urgency"": 4,
+  ""summary"": ""Double charged for subscription, refund requested"",
+  ""needs_human"": true
+}"
+phi4-mini,enforced,0.0,"I was charged twice for my subscription this month, please refund one.",2,ok_first_try,"{
+  ""category"": ""billing"",
+  ""urgency"": 4,
+  ""summary"": ""Double charged for subscription, refund requested"",
+  ""needs_human"": true
+}"
+phi4-mini,enforced,0.0,"I was charged twice for my subscription this month, please refund one.",3,ok_first_try,"{
+  ""category"": ""billing"",
+  ""urgency"": 4,
+  ""summary"": ""Double charged for subscription, refund requested"",
+  ""needs_human"": true
+}"
+phi4-mini,enforced,0.0,The app crashes every time I open the settings page on Android.,1,ok_first_try,"{
+  ""category"": ""technical"",
+  ""urgency"": 4,
+  ""summary"": ""App crashes on settings page"",
+  ""needs_human"": true
+}"
+phi4-mini,enforced,0.0,The app crashes every time I open the settings page on Android.,2,ok_first_try,"{
+  ""category"": ""technical"",
+  ""urgency"": 4,
+  ""summary"": ""App crashes on settings page"",
+  ""needs_human"": true
+}"
+phi4-mini,enforced,0.0,The app crashes every time I open the settings page on Android.,3,ok_first_try,"{
+  ""category"": ""technical"",
+  ""urgency"": 4,
+  ""summary"": ""App crashes on settings page"",
+  ""needs_human"": true
+}"
+phi4-mini,enforced,0.0,I forgot my password and the reset email never arrives.,1,ok_first_try,"{
+  ""category"": ""account"",
+  ""urgency"": 4,
+  ""summary"": ""Password reset email not received"",
+  ""needs_human"": true
+}"
+phi4-mini,enforced,0.0,I forgot my password and the reset email never arrives.,2,ok_first_try,"{
+  ""category"": ""account"",
+  ""urgency"": 4,
+  ""summary"": ""Password reset email not received"",
+  ""needs_human"": true
+}"
+phi4-mini,enforced,0.0,I forgot my password and the reset email never arrives.,3,ok_first_try,"{
+  ""category"": ""account"",
+  ""urgency"": 4,
+  ""summary"": ""Password reset email not received"",
+  ""needs_human"": true
+}"
+phi4-mini,enforced,0.0,Do you offer a student discount?,1,ok_first_try,"{
+  ""category"": ""account"",
+  ""urgency"": 2,
+  ""summary"": ""Inquiry about student discount availability"",
+  ""needs_human"": true
+}"
+phi4-mini,enforced,0.0,Do you offer a student discount?,2,ok_first_try,"{
+  ""category"": ""account"",
+  ""urgency"": 2,
+  ""summary"": ""Inquiry about student discount availability"",
+  ""needs_human"": true
+}"
+phi4-mini,enforced,0.0,Do you offer a student discount?,3,ok_first_try,"{
+  ""category"": ""account"",
+  ""urgency"": 2,
+  ""summary"": ""Inquiry about student discount availability"",
+  ""needs_human"": true
+}"
+phi4-mini,enforced,0.0,URGENT: our whole team cannot log in and we have a demo in 1 hour!,1,ok_first_try,"{
+  ""category"": ""technical"",
+  ""urgency"": 5,
+  ""summary"": ""Team-wide login issue before demo"",
+  ""needs_human"": true
+}"
+phi4-mini,enforced,0.0,URGENT: our whole team cannot log in and we have a demo in 1 hour!,2,ok_first_try,"{
+  ""category"": ""technical"",
+  ""urgency"": 5,
+  ""summary"": ""Team-wide login issue before demo"",
+  ""needs_human"": true
+}"
+phi4-mini,enforced,0.0,URGENT: our whole team cannot log in and we have a demo in 1 hour!,3,ok_first_try,"{
+  ""category"": ""technical"",
+  ""urgency"": 5,
+  ""summary"": ""Team-wide login issue before demo"",
+  ""needs_human"": true
+}"
+phi4-mini,enforced,0.0,Please update the billing address on my invoice.,1,ok_first_try,"{
+  ""category"": ""billing"",
+  ""urgency"": 2,
+  ""summary"": ""Update billing address"",
+  ""needs_human"": true
+}"
+phi4-mini,enforced,0.0,Please update the billing address on my invoice.,2,ok_first_try,"{
+  ""category"": ""billing"",
+  ""urgency"": 2,
+  ""summary"": ""Update billing address"",
+  ""needs_human"": true
+}"
+phi4-mini,enforced,0.0,Please update the billing address on my invoice.,3,ok_first_try,"{
+  ""category"": ""billing"",
+  ""urgency"": 2,
+  ""summary"": ""Update billing address"",
+  ""needs_human"": true
+}"
+phi4-mini,enforced,0.0,The export to CSV button does nothing when I click it.,1,ok_first_try,"{
+  ""category"": ""technical"",
+  ""urgency"": 4,
+  ""summary"": ""Export to CSV button is unresponsive"",
+  ""needs_human"": true
+}"
+phi4-mini,enforced,0.0,The export to CSV button does nothing when I click it.,2,ok_first_try,"{
+  ""category"": ""technical"",
+  ""urgency"": 4,
+  ""summary"": ""Export to CSV button is unresponsive"",
+  ""needs_human"": true
+}"
+phi4-mini,enforced,0.0,The export to CSV button does nothing when I click it.,3,ok_first_try,"{
+  ""category"": ""technical"",
+  ""urgency"": 4,
+  ""summary"": ""Export to CSV button is unresponsive"",
+  ""needs_human"": true
+}"
+phi4-mini,enforced,0.0,I want to delete my account and all my data.,1,ok_first_try,"{
+  ""category"": ""account"",
+  ""urgency"": 5,
+  ""summary"": ""Request to delete account and all data"",
+  ""needs_human"": true
+}"
+phi4-mini,enforced,0.0,I want to delete my account and all my data.,2,ok_first_try,"{
+  ""category"": ""account"",
+  ""urgency"": 5,
+  ""summary"": ""Request to delete account and all data"",
+  ""needs_human"": true
+}"
+phi4-mini,enforced,0.0,I want to delete my account and all my data.,3,ok_first_try,"{
+  ""category"": ""account"",
+  ""urgency"": 5,
+  ""summary"": ""Request to delete account and all data"",
+  ""needs_human"": true
+}"
+phi4-mini,enforced,0.7,"I was charged twice for my subscription this month, please refund one.",1,ok_first_try,"{
+  ""category"": ""billing"",
+  ""urgency"": 4,
+  ""summary"": ""Double charge for subscription; refund requested."",
+  ""needs_human"": true
+}"
+phi4-mini,enforced,0.7,"I was charged twice for my subscription this month, please refund one.",2,ok_first_try,"{
+  ""category"": ""billing"",
+  ""urgency"": 4,
+  ""summary"": ""Double charge on subscription, refund requested"",
+  ""needs_human"": true
+}"
+phi4-mini,enforced,0.7,"I was charged twice for my subscription this month, please refund one.",3,ok_first_try,"{
+  ""category"": ""billing"",
+  ""urgency"": 4,
+  ""summary"": ""Double charged for subscription, refund one."",
+  ""needs_human"": true
+}"
+phi4-mini,enforced,0.7,The app crashes every time I open the settings page on Android.,1,ok_first_try,"{
+  ""category"": ""technical"",
+  ""urgency"": 4,
+  ""summary"": ""App crashes on settings page"",
+  ""needs_human"": true
+}"
+phi4-mini,enforced,0.7,The app crashes every time I open the settings page on Android.,2,ok_first_try,"{
+  ""category"": ""technical"",
+  ""urgency"": 4,
+  ""summary"": ""App crashes on settings page"",
+  ""needs_human"": true
+}"
+phi4-mini,enforced,0.7,The app crashes every time I open the settings page on Android.,3,ok_first_try,"{
+  ""category"": ""technical"",
+  ""urgency"": 4,
+  ""summary"": ""App crashes on settings page"",
+  ""needs_human"": true
+}"
+phi4-mini,enforced,0.7,I forgot my password and the reset email never arrives.,1,ok_first_try,"{
+  ""category"": ""account"",
+  ""urgency"": 4,
+  ""summary"": ""Password reset request failed - no email received"",
+  ""needs_human"": true
+}"
+phi4-mini,enforced,0.7,I forgot my password and the reset email never arrives.,2,ok_first_try,"{
+  ""category"": ""account"",
+  ""urgency"": 4,
+  ""summary"": ""Password reset request failed"",
+  ""needs_human"": true
+}"
+phi4-mini,enforced,0.7,I forgot my password and the reset email never arrives.,3,ok_first_try,"{
+  ""category"": ""account"",
+  ""urgency"": 4,
+  ""summary"": ""Password reset assistance needed"",
+  ""needs_human"": true
+}"
+phi4-mini,enforced,0.7,Do you offer a student discount?,1,ok_first_try,"{
+  ""category"": ""account"",
+  ""urgency"": 2,
+  ""summary"": ""Inquiring about student discount availability"",
+  ""needs_human"": true
+}"
+phi4-mini,enforced,0.7,Do you offer a student discount?,2,ok_first_try,"{
+  ""category"": ""account"",
+  ""urgency"": 2,
+  ""summary"": ""Inquiry about student discount"",
+  ""needs_human"": true
+}"
+phi4-mini,enforced,0.7,Do you offer a student discount?,3,ok_first_try,"{
+  ""category"": ""account"",
+  ""urgency"": 2,
+  ""summary"": ""Inquiry about student discount availability"",
+  ""needs_human"": true
+}"
+phi4-mini,enforced,0.7,URGENT: our whole team cannot log in and we have a demo in 1 hour!,1,ok_first_try,"{
+  ""category"": ""technical"",
+  ""urgency"": 5,
+  ""summary"": ""Team-wide login issue before demo"",
+  ""needs_human"": true
+}"
+phi4-mini,enforced,0.7,URGENT: our whole team cannot log in and we have a demo in 1 hour!,2,ok_first_try,"{
+  ""category"": ""technical"",
+  ""urgency"": 5,
+  ""summary"": ""Team-wide login issue before a demo"",
+  ""needs_human"": true
+}"
+phi4-mini,enforced,0.7,URGENT: our whole team cannot log in and we have a demo in 1 hour!,3,ok_first_try,"{
+  ""category"": ""technical"",
+  ""urgency"": 5,
+  ""summary"": ""Team unable to log in, urgent demo in 1 hour"",
+  ""needs_human"": true
+}"
+phi4-mini,enforced,0.7,Please update the billing address on my invoice.,1,ok_first_try,"{
+  ""category"": ""billing"",
+  ""urgency"": 2,
+  ""summary"": ""Update billing address on invoice"",
+  ""needs_human"": true
+}"
+phi4-mini,enforced,0.7,Please update the billing address on my invoice.,2,ok_first_try,"{
+  ""category"": ""billing"",
+  ""urgency"": 3,
+  ""summary"": ""Update billing address on invoice"",
+  ""needs_human"": false
+}"
+phi4-mini,enforced,0.7,Please update the billing address on my invoice.,3,ok_first_try,"{
+  ""category"": ""billing"",
+  ""urgency"": 3,
+  ""summary"": ""Update Billing Address"",
+  ""needs_human"": true
+}"
+phi4-mini,enforced,0.7,The export to CSV button does nothing when I click it.,1,ok_first_try,"{
+  ""category"": ""technical"",
+  ""urgency"": 4,
+  ""summary"": ""Export button failure"",
+  ""needs_human"": true
+}"
+phi4-mini,enforced,0.7,The export to CSV button does nothing when I click it.,2,ok_first_try,"{
+  ""category"": ""technical"",
+  ""urgency"": 4,
+  ""summary"": ""Export button non-functional"",
+  ""needs_human"": true
+}"
+phi4-mini,enforced,0.7,The export to CSV button does nothing when I click it.,3,ok_first_try,"{
+  ""category"": ""technical"",
+  ""urgency"": 4,
+  ""summary"": ""Export to CSV button unresponsive"",
+  ""needs_human"": true
+}"
+phi4-mini,enforced,0.7,I want to delete my account and all my data.,1,ok_first_try,"{
+  ""category"": ""account"",
+  ""urgency"": 5,
+  ""summary"": ""Account deletion request"",
+  ""needs_human"": true
+}"
+phi4-mini,enforced,0.7,I want to delete my account and all my data.,2,ok_first_try,"{
+  ""category"": ""account"",
+  ""urgency"": 5,
+  ""summary"": ""Request to delete account and all personal data"",
+  ""needs_human"": true
+}"
+phi4-mini,enforced,0.7,I want to delete my account and all my data.,3,ok_first_try,"{
+  ""category"": ""account"",
+  ""urgency"": 5,
+  ""summary"": ""Request to delete account and personal data"",
+  ""needs_human"": true
+}"
+phi4-mini,prompt_only,0.0,"I was charged twice for my subscription this month, please refund one.",1,failed,"```json
+{
+  ""category"": ""billing"",
+  ""urgency"": 4,
+  ""summary"": ""Double charged for subscription, request refund for one charge"",
+  ""needs_human"": true
+}
+```"
+phi4-mini,prompt_only,0.0,"I was charged twice for my subscription this month, please refund one.",2,failed,"```json
+{
+  ""category"": ""billing"",
+  ""urgency"": 4,
+  ""summary"": ""Double charged for subscription, request refund for one charge"",
+  ""needs_human"": true
+}
+```"
+phi4-mini,prompt_only,0.0,"I was charged twice for my subscription this month, please refund one.",3,failed,"```json
+{
+  ""category"": ""billing"",
+  ""urgency"": 4,
+  ""summary"": ""Double charged for subscription, request refund for one charge"",
+  ""needs_human"": true
+}
+```"
+phi4-mini,prompt_only,0.0,The app crashes every time I open the settings page on Android.,1,failed,"```json
+{
+  ""category"": ""technical"",
+  ""urgency"": 4,
+  ""summary"": ""App crashes on settings page"",
+  ""needs_human"": true
+}
+```"
+phi4-mini,prompt_only,0.0,The app crashes every time I open the settings page on Android.,2,failed,"```json
+{
+  ""category"": ""technical"",
+  ""urgency"": 4,
+  ""summary"": ""App crashes on settings page"",
+  ""needs_human"": true
+}
+```"
+phi4-mini,prompt_only,0.0,The app crashes every time I open the settings page on Android.,3,failed,"```json
+{
+  ""category"": ""technical"",
+  ""urgency"": 4,
+  ""summary"": ""App crashes on settings page"",
+  ""needs_human"": true
+}
+```"
+phi4-mini,prompt_only,0.0,I forgot my password and the reset email never arrives.,1,failed,"```json
+{
+  ""category"": ""account"",
+  ""urgency"": 4,
+  ""summary"": ""Password reset email not received"",
+  ""needs_human"": true
+}
+```"
+phi4-mini,prompt_only,0.0,I forgot my password and the reset email never arrives.,2,failed,"```json
+{
+  ""category"": ""account"",
+  ""urgency"": 4,
+  ""summary"": ""Password reset email not received"",
+  ""needs_human"": true
+}
+```"
+phi4-mini,prompt_only,0.0,I forgot my password and the reset email never arrives.,3,failed,"```json
+{
+  ""category"": ""account"",
+  ""urgency"": 4,
+  ""summary"": ""Password reset email not received"",
+  ""needs_human"": true
+}
+```"
+phi4-mini,prompt_only,0.0,Do you offer a student discount?,1,failed,"```json
+{
+  ""category"": ""account"",
+  ""urgency"": 2,
+  ""summary"": ""Inquiry about student discount availability"",
+  ""needs_human"": true
+}
+```"
+phi4-mini,prompt_only,0.0,Do you offer a student discount?,2,failed,"```json
+{
+  ""category"": ""account"",
+  ""urgency"": 2,
+  ""summary"": ""Inquiry about student discount availability"",
+  ""needs_human"": true
+}
+```"
+phi4-mini,prompt_only,0.0,Do you offer a student discount?,3,failed,"```json
+{
+  ""category"": ""account"",
+  ""urgency"": 2,
+  ""summary"": ""Inquiry about student discount availability"",
+  ""needs_human"": true
+}
+```"
+phi4-mini,prompt_only,0.0,URGENT: our whole team cannot log in and we have a demo in 1 hour!,1,failed,"```json
+{
+  ""category"": ""technical"",
+  ""urgency"": 5,
+  ""summary"": ""Team-wide login issue before demo"",
+  ""needs_human"": true
+}
+```"
+phi4-mini,prompt_only,0.0,URGENT: our whole team cannot log in and we have a demo in 1 hour!,2,failed,"```json
+{
+  ""category"": ""technical"",
+  ""urgency"": 5,
+  ""summary"": ""Team-wide login issue before demo"",
+  ""needs_human"": true
+}
+```"
+phi4-mini,prompt_only,0.0,URGENT: our whole team cannot log in and we have a demo in 1 hour!,3,failed,"```json
+{
+  ""category"": ""technical"",
+  ""urgency"": 5,
+  ""summary"": ""Team-wide login issue before demo"",
+  ""needs_human"": true
+}
+```"
+phi4-mini,prompt_only,0.0,Please update the billing address on my invoice.,1,failed,"```json
+
+{
+
+  ""category"": ""billing"",
+
+  ""urgency"": 2,
+
+  ""summary"": ""Update billing address on invoice"",
+
+  ""needs_human"": true
+
+}
+
+```"
+phi4-mini,prompt_only,0.0,Please update the billing address on my invoice.,2,failed,"```json
+
+{
+
+  ""category"": ""billing"",
+
+  ""urgency"": 2,
+
+  ""summary"": ""Update billing address on invoice"",
+
+  ""needs_human"": true
+
+}
+
+```"
+phi4-mini,prompt_only,0.0,Please update the billing address on my invoice.,3,failed,"```json
+
+{
+
+  ""category"": ""billing"",
+
+  ""urgency"": 2,
+
+  ""summary"": ""Update billing address on invoice"",
+
+  ""needs_human"": true
+
+}
+
+```"
+phi4-mini,prompt_only,0.0,The export to CSV button does nothing when I click it.,1,failed,"```json
+{
+  ""category"": ""technical"",
+  ""urgency"": 4,
+  ""summary"": ""Export to CSV button is unresponsive"",
+  ""needs_human"": true
+}
+```"
+phi4-mini,prompt_only,0.0,The export to CSV button does nothing when I click it.,2,failed,"```json
+{
+  ""category"": ""technical"",
+  ""urgency"": 4,
+  ""summary"": ""Export to CSV button is unresponsive"",
+  ""needs_human"": true
+}
+```"
+phi4-mini,prompt_only,0.0,The export to CSV button does nothing when I click it.,3,failed,"```json
+{
+  ""category"": ""technical"",
+  ""urgency"": 4,
+  ""summary"": ""Export to CSV button is unresponsive"",
+  ""needs_human"": true
+}
+```"
+phi4-mini,prompt_only,0.0,I want to delete my account and all my data.,1,failed,"```json
+{
+  ""category"": ""account"",
+  ""urgency"": 5,
+  ""summary"": ""Request to delete account and all data"",
+  ""needs_human"": true
+}
+```"
+phi4-mini,prompt_only,0.0,I want to delete my account and all my data.,2,failed,"```json
+{
+  ""category"": ""account"",
+  ""urgency"": 5,
+  ""summary"": ""Request to delete account and all data"",
+  ""needs_human"": true
+}
+```"
+phi4-mini,prompt_only,0.0,I want to delete my account and all my data.,3,failed,"```json
+{
+  ""category"": ""account"",
+  ""urgency"": 5,
+  ""summary"": ""Request to delete account and all data"",
+  ""needs_human"": true
+}
+```"
+phi4-mini,prompt_only,0.7,"I was charged twice for my subscription this month, please refund one.",1,failed,"```json
+{
+  ""category"": ""billing"",
+  ""urgency"": 4,
+  ""summary"": ""Double charged for subscription, refund requested"",
+  ""needs_human"": true
+}
+```"
+phi4-mini,prompt_only,0.7,"I was charged twice for my subscription this month, please refund one.",2,failed,"```json
+{
+  ""category"": ""billing"",
+  ""urgency"": 4,
+  ""summary"": ""Double charged for subscription, refund needed"",
+  ""needs_human"": true
+}
+```"
+phi4-mini,prompt_only,0.7,"I was charged twice for my subscription this month, please refund one.",3,failed,"```json
+{
+  ""category"": ""billing"",
+  ""urgency"": 4,
+  ""summary"": ""Double charge for subscription, needs refund"",
+  ""needs_human"": true
+}
+```"
+phi4-mini,prompt_only,0.7,The app crashes every time I open the settings page on Android.,1,failed,"```json
+{
+  ""category"": ""technical"",
+  ""urgency"": 4,
+  ""summary"": ""App crashes when accessing settings on Android"",
+  ""needs_human"": true
+}
+```"
+phi4-mini,prompt_only,0.7,The app crashes every time I open the settings page on Android.,2,failed,"```json
+{
+  ""category"": ""technical"",
+  ""urgency"": 4,
+  ""summary"": ""App crashes on settings page"",
+  ""needs_human"": true
+}
+```"
+phi4-mini,prompt_only,0.7,The app crashes every time I open the settings page on Android.,3,failed,"```json
+{
+  ""category"": ""technical"",
+  ""urgency"": 4,
+  ""summary"": ""App crashes when accessing settings page on Android"",
+  ""needs_human"": true
+}
+```"
+phi4-mini,prompt_only,0.7,I forgot my password and the reset email never arrives.,1,failed,"```json
+{
+  ""category"": ""account"",
+  ""urgency"": 4,
+  ""summary"": ""Password reset email not received"",
+  ""needs_human"": true
+}
+```"
+phi4-mini,prompt_only,0.7,I forgot my password and the reset email never arrives.,2,failed,"```json
+{
+  ""category"": ""account"",
+  ""urgency"": 4,
+  ""summary"": ""Password reset email not received"",
+  ""needs_human"": true
+}
+```"
+phi4-mini,prompt_only,0.7,I forgot my password and the reset email never arrives.,3,failed,"```json
+{
+  ""category"": ""account"",
+  ""urgency"": 4,
+  ""summary"": ""Forgot password and no reset email received"",
+  ""needs_human"": true
+}
+```"
+phi4-mini,prompt_only,0.7,Do you offer a student discount?,1,failed,"```json
+{
+  ""category"": ""account"",
+  ""urgency"": 3,
+  ""summary"": ""Inquiry about student discount"",
+  ""needs_human"": true
+}
+```"
+phi4-mini,prompt_only,0.7,Do you offer a student discount?,2,failed,"```json
+{
+  ""category"": ""account"",
+  ""urgency"": 2,
+  ""summary"": ""Inquiry about student discount availability"",
+  ""needs_human"": true
+}
+```"
+phi4-mini,prompt_only,0.7,Do you offer a student discount?,3,failed,"```json
+{
+  ""category"": ""account"",
+  ""urgency"": 2,
+  ""summary"": ""Inquiring about student discounts"",
+  ""needs_human"": true
+}
+```"
+phi4-mini,prompt_only,0.7,URGENT: our whole team cannot log in and we have a demo in 1 hour!,1,failed,"```json
+{
+  ""category"": ""technical"",
+  ""urgency"": 5,
+  ""summary"": ""Team unable to log in, demo in 1 hour"",
+  ""needs_human"": true
+}
+```"
+phi4-mini,prompt_only,0.7,URGENT: our whole team cannot log in and we have a demo in 1 hour!,2,failed,"```json
+{
+  ""category"": ""technical"",
+  ""urgency"": 5,
+  ""summary"": ""Team cannot log in for demo"",
+  ""needs_human"": true
+}
+```"
+phi4-mini,prompt_only,0.7,URGENT: our whole team cannot log in and we have a demo in 1 hour!,3,failed,"```json
+{
+  ""category"": ""technical"",
+  ""urgency"": 5,
+  ""summary"": ""Team-wide login issue before demo"",
+  ""needs_human"": true
+}
+```"
+phi4-mini,prompt_only,0.7,Please update the billing address on my invoice.,1,failed,"```json
+
+{
+
+  ""category"": ""billing"",
+
+  ""urgency"": 2,
+
+  ""summary"": ""Update billing address on invoice"",
+
+  ""needs_human"": true
+
+}
+
+```"
+phi4-mini,prompt_only,0.7,Please update the billing address on my invoice.,2,failed,"```json
+
+{
+
+  ""category"": ""billing"",
+
+  ""urgency"": 2,
+
+  ""summary"": ""Request to update billing address"",
+
+  ""needs_human"": true
+
+}
+
+```"
+phi4-mini,prompt_only,0.7,Please update the billing address on my invoice.,3,failed,"```json
+
+{
+
+  ""category"": ""billing"",
+
+  ""urgency"": 3,
+
+  ""summary"": ""Update billing address on invoice"",
+
+  ""needs_human"": true
+
+}
+
+```"
+phi4-mini,prompt_only,0.7,The export to CSV button does nothing when I click it.,1,failed,"```json
+{
+  ""category"": ""technical"",
+  ""urgency"": 4,
+  ""summary"": ""Export to CSV button not functioning"",
+  ""needs_human"": true
+}
+```"
+phi4-mini,prompt_only,0.7,The export to CSV button does nothing when I click it.,2,failed,"```json
+{
+  ""category"": ""technical"",
+  ""urgency"": 4,
+  ""summary"": ""Export button non-functional"",
+  ""needs_human"": true
+}
+```"
+phi4-mini,prompt_only,0.7,The export to CSV button does nothing when I click it.,3,failed,"```json
+{
+  ""category"": ""technical"",
+  ""urgency"": 4,
+  ""summary"": ""Export button malfunction"",
+  ""needs_human"": true
+}
+```"
+phi4-mini,prompt_only,0.7,I want to delete my account and all my data.,1,failed,"```json
+{
+  ""category"": ""account"",
+  ""urgency"": 5,
+  ""summary"": ""Request to delete account and all associated data"",
+  ""needs_human"": true
+}
+```"
+phi4-mini,prompt_only,0.7,I want to delete my account and all my data.,2,failed,"```json
+{
+  ""category"": ""account"",
+  ""urgency"": 5,
+  ""summary"": ""Request to delete account and all data"",
+  ""needs_human"": true
+}
+```"
+phi4-mini,prompt_only,0.7,I want to delete my account and all my data.,3,failed,"```json
+{
+  ""category"": ""account"",
+  ""urgency"": 5,
+  ""summary"": ""Request to delete account and all data"",
+  ""needs_human"": true
+}
+```"
+mistral:7b,enforced,0.0,"I was charged twice for my subscription this month, please refund one.",1,ok_first_try,"{
+  ""category"": ""billing"",
+  ""urgency"": 4,
+  ""summary"": ""Double charge for subscription"",
+  ""needs_human"": true
+}"
+mistral:7b,enforced,0.0,"I was charged twice for my subscription this month, please refund one.",2,ok_first_try,"{
+  ""category"": ""billing"",
+  ""urgency"": 4,
+  ""summary"": ""Double charge for subscription"",
+  ""needs_human"": true
+}"
+mistral:7b,enforced,0.0,"I was charged twice for my subscription this month, please refund one.",3,ok_first_try,"{
+  ""category"": ""billing"",
+  ""urgency"": 4,
+  ""summary"": ""Double charge for subscription"",
+  ""needs_human"": true
+}"
+mistral:7b,enforced,0.0,The app crashes every time I open the settings page on Android.,1,ok_first_try,"{
+  ""category"": ""technical"",
+  ""urgency"": 5,
+  ""summary"": ""Android settings page crashing"",
+  ""needs_human"": true
+}"
+mistral:7b,enforced,0.0,The app crashes every time I open the settings page on Android.,2,ok_first_try,"{
+  ""category"": ""technical"",
+  ""urgency"": 5,
+  ""summary"": ""Android settings page crashing"",
+  ""needs_human"": true
+}"
+mistral:7b,enforced,0.0,The app crashes every time I open the settings page on Android.,3,ok_first_try,"{
+  ""category"": ""technical"",
+  ""urgency"": 5,
+  ""summary"": ""Android settings page crashing"",
+  ""needs_human"": true
+}"
+mistral:7b,enforced,0.0,I forgot my password and the reset email never arrives.,1,ok_first_try,"{
+  ""category"": ""technical"",
+  ""urgency"": 5,
+  ""summary"": ""Forgot password, no reset email"",
+  ""needs_human"": true
+}"
+mistral:7b,enforced,0.0,I forgot my password and the reset email never arrives.,2,ok_first_try,"{
+  ""category"": ""technical"",
+  ""urgency"": 5,
+  ""summary"": ""Forgot password, no reset email"",
+  ""needs_human"": true
+}"
+mistral:7b,enforced,0.0,I forgot my password and the reset email never arrives.,3,ok_first_try,"{
+  ""category"": ""technical"",
+  ""urgency"": 5,
+  ""summary"": ""Forgot password, no reset email"",
+  ""needs_human"": true
+}"
+mistral:7b,enforced,0.0,Do you offer a student discount?,1,ok_first_try,"{""category"": ""account"", ""urgency"": 3, ""summary"": ""Student discount inquiry"", ""needs_human"": true}"
+mistral:7b,enforced,0.0,Do you offer a student discount?,2,ok_first_try,"{""category"": ""account"", ""urgency"": 3, ""summary"": ""Student discount inquiry"", ""needs_human"": true}"
+mistral:7b,enforced,0.0,Do you offer a student discount?,3,ok_first_try,"{""category"": ""account"", ""urgency"": 3, ""summary"": ""Student discount inquiry"", ""needs_human"": true}"
+mistral:7b,enforced,0.0,URGENT: our whole team cannot log in and we have a demo in 1 hour!,1,ok_first_try,"{
+  ""category"": ""technical"",
+  ""urgency"": 5,
+  ""summary"": ""Whole team unable to log in before demo"",
+  ""needs_human"": true
+}"
+mistral:7b,enforced,0.0,URGENT: our whole team cannot log in and we have a demo in 1 hour!,2,ok_first_try,"{
+  ""category"": ""technical"",
+  ""urgency"": 5,
+  ""summary"": ""Whole team unable to log in before demo"",
+  ""needs_human"": true
+}"
+mistral:7b,enforced,0.0,URGENT: our whole team cannot log in and we have a demo in 1 hour!,3,ok_first_try,"{
+  ""category"": ""technical"",
+  ""urgency"": 5,
+  ""summary"": ""Whole team unable to log in before demo"",
+  ""needs_human"": true
+}"
+mistral:7b,enforced,0.0,Please update the billing address on my invoice.,1,ok_first_try,"{
+  ""category"": ""billing"",
+  ""urgency"": 3,
+  ""summary"": ""Update billing address"",
+  ""needs_human"": true
+}"
+mistral:7b,enforced,0.0,Please update the billing address on my invoice.,2,ok_first_try,"{
+  ""category"": ""billing"",
+  ""urgency"": 3,
+  ""summary"": ""Update billing address"",
+  ""needs_human"": true
+}"
+mistral:7b,enforced,0.0,Please update the billing address on my invoice.,3,ok_first_try,"{
+  ""category"": ""billing"",
+  ""urgency"": 3,
+  ""summary"": ""Update billing address"",
+  ""needs_human"": true
+}"
+mistral:7b,enforced,0.0,The export to CSV button does nothing when I click it.,1,ok_first_try,"{""category"": ""technical"",
+""urgency"": 3,
+""summary"": ""Issue with software functionality"",
+""needs_human"": true}"
+mistral:7b,enforced,0.0,The export to CSV button does nothing when I click it.,2,ok_first_try,"{""category"": ""other"",
+""urgency"": 3,
+""summary"": ""Inquiry about product features"",
+""needs_human"": true}"
+mistral:7b,enforced,0.0,The export to CSV button does nothing when I click it.,3,ok_first_try,"{""category"": ""other"",
+""urgency"": 3,
+""summary"": ""Inquiry about product features"",
+""needs_human"": true}"
+mistral:7b,enforced,0.0,I want to delete my account and all my data.,1,ok_first_try,"{
+  ""category"": ""account"",
+  ""urgency"": 5,
+  ""summary"": ""Account deletion request"",
+  ""needs_human"": true
+}"
+mistral:7b,enforced,0.0,I want to delete my account and all my data.,2,ok_first_try,"{
+  ""category"": ""account"",
+  ""urgency"": 5,
+  ""summary"": ""Account deletion request"",
+  ""needs_human"": true
+}"
+mistral:7b,enforced,0.0,I want to delete my account and all my data.,3,ok_first_try,"{
+  ""category"": ""account"",
+  ""urgency"": 5,
+  ""summary"": ""Account deletion request"",
+  ""needs_human"": true
+}"
+mistral:7b,enforced,0.7,"I was charged twice for my subscription this month, please refund one.",1,ok_first_try,"{
+  ""category"": ""billing"",
+  ""urgency"": 4,
+  ""summary"": ""Double billing for subscription"",
+  ""needs_human"": true
+}"
+mistral:7b,enforced,0.7,"I was charged twice for my subscription this month, please refund one.",2,ok_first_try,"{""category"": ""billing"", ""urgency"": 4, ""summary"": ""Double charge for subscription this month"", ""needs_human"": true}"
+mistral:7b,enforced,0.7,"I was charged twice for my subscription this month, please refund one.",3,ok_first_try,"{
+  ""category"": ""billing"",
+  ""urgency"": 5,
+  ""summary"": ""Double billing for subscription"",
+  ""needs_human"": true
+}"
+mistral:7b,enforced,0.7,The app crashes every time I open the settings page on Android.,1,ok_first_try,"{
+  ""category"": ""technical"",
+  ""urgency"": 5,
+  ""summary"": ""Android settings page crashing"",
+  ""needs_human"": true
+}"
+mistral:7b,enforced,0.7,The app crashes every time I open the settings page on Android.,2,ok_first_try,"{
+  ""category"": ""technical"",
+  ""urgency"": 5,
+  ""summary"": ""Android app crashes on settings page"",
+  ""needs_human"": true
+}"
+mistral:7b,enforced,0.7,The app crashes every time I open the settings page on Android.,3,ok_first_try,"{
+  ""category"": ""technical"",
+  ""urgency"": 5,
+  ""summary"": ""Android app settings page crashes"",
+  ""needs_human"": true
+}"
+mistral:7b,enforced,0.7,I forgot my password and the reset email never arrives.,1,ok_first_try,"{""category"": ""technical"", ""urgency"": 5, ""summary"": ""Forgot password, no reset email"", ""needs_human"": true}"
+mistral:7b,enforced,0.7,I forgot my password and the reset email never arrives.,2,ok_first_try,"{
+  ""category"": ""technical"",
+  ""urgency"": 5,
+  ""summary"": ""Forgetting password, no reset email received"",
+  ""needs_human"": true
+}"
+mistral:7b,enforced,0.7,I forgot my password and the reset email never arrives.,3,ok_first_try,"{
+  ""category"": ""technical"",
+  ""urgency"": 5,
+  ""summary"": ""Forgot password, no reset email received"",
+  ""needs_human"": true
+}"
+mistral:7b,enforced,0.7,Do you offer a student discount?,1,ok_first_try,"{
+  ""category"": ""account"",
+  ""urgency"": 3,
+  ""summary"": ""Do you offer a student discount?"",
+  ""needs_human"": true
+}"
+mistral:7b,enforced,0.7,Do you offer a student discount?,2,ok_first_try,"{
+  ""category"": ""account"",
+  ""urgency"": 3,
+  ""summary"": ""Inquiry about student discount"",
+  ""needs_human"": true
+}"
+mistral:7b,enforced,0.7,Do you offer a student discount?,3,ok_first_try,"{""category"": ""account"", ""urgency"": 3, ""summary"": ""Inquiry about student discount"", ""needs_human"": true}"
+mistral:7b,enforced,0.7,URGENT: our whole team cannot log in and we have a demo in 1 hour!,1,ok_first_try,"{""category"": ""technical"", ""urgency"": 5, ""summary"": ""Unable to log in for team demo in 1 hour"", ""needs_human"": true}"
+mistral:7b,enforced,0.7,URGENT: our whole team cannot log in and we have a demo in 1 hour!,2,ok_first_try,"{
+  ""category"": ""technical"",
+  ""urgency"": 5,
+  ""summary"": ""Team-wide login issue before demo"",
+  ""needs_human"": true
+}"
+mistral:7b,enforced,0.7,URGENT: our whole team cannot log in and we have a demo in 1 hour!,3,ok_first_try,"{""category"": ""technical"", ""urgency"": 5, ""summary"": ""Whole team cannot log in - urgent demo in 1 hour"", ""needs_human"": true}"
+mistral:7b,enforced,0.7,Please update the billing address on my invoice.,1,ok_first_try,"{""category"": ""billing"", ""urgency"": 3, ""summary"": ""Update billing address"", ""needs_human"": true}"
+mistral:7b,enforced,0.7,Please update the billing address on my invoice.,2,ok_first_try,"{
+  ""category"": ""billing"",
+  ""urgency"": 3,
+  ""summary"": ""Update billing address"",
+  ""needs_human"": true
+}"
+mistral:7b,enforced,0.7,Please update the billing address on my invoice.,3,ok_first_try,"{
+  ""category"": ""billing"",
+  ""urgency"": 3,
+  ""summary"": ""Update billing address"",
+  ""needs_human"": true
+}"
+mistral:7b,enforced,0.7,The export to CSV button does nothing when I click it.,1,ok_first_try,"{""category"": ""technical"",
+""urgency"": 3,
+""summary"": ""Device not connecting to the network"",
+""needs_human"": true}"
+mistral:7b,enforced,0.7,The export to CSV button does nothing when I click it.,2,ok_first_try,"{""category"": ""technical"",
+""urgency"": 3,
+""summary"": ""Device not connecting to wifi"",
+""needs_human"": true}"
+mistral:7b,enforced,0.7,The export to CSV button does nothing when I click it.,3,ok_first_try,"{""category"": ""technical"",
+""urgency"": 3,
+""summary"": ""Issue with software functionality"",
+""needs_human"": true}"
+mistral:7b,enforced,0.7,I want to delete my account and all my data.,1,ok_first_try,"{
+  ""category"": ""account"",
+  ""urgency"": 5,
+  ""summary"": ""Account deletion request"",
+  ""needs_human"": true
+}"
+mistral:7b,enforced,0.7,I want to delete my account and all my data.,2,ok_first_try,"{
+  ""category"": ""account"",
+  ""urgency"": 5,
+  ""summary"": ""Account deletion request"",
+  ""needs_human"": true
+}"
+mistral:7b,enforced,0.7,I want to delete my account and all my data.,3,ok_first_try,"{
+  ""category"": ""account"",
+  ""urgency"": 5,
+  ""summary"": ""Account deletion request"",
+  ""needs_human"": true
+}"
+mistral:7b,prompt_only,0.0,"I was charged twice for my subscription this month, please refund one.",1,ok_first_try,"{
+  ""category"": ""billing"",
+  ""urgency"": 5,
+  ""summary"": ""Double charge for subscription"",
+  ""needs_human"": true
+}"
+mistral:7b,prompt_only,0.0,"I was charged twice for my subscription this month, please refund one.",2,ok_first_try,"{
+  ""category"": ""billing"",
+  ""urgency"": 5,
+  ""summary"": ""Double charge for subscription"",
+  ""needs_human"": true
+}"
+mistral:7b,prompt_only,0.0,"I was charged twice for my subscription this month, please refund one.",3,ok_first_try,"{
+  ""category"": ""billing"",
+  ""urgency"": 5,
+  ""summary"": ""Double charge for subscription"",
+  ""needs_human"": true
+}"
+mistral:7b,prompt_only,0.0,The app crashes every time I open the settings page on Android.,1,ok_first_try,"{
+  ""category"": ""technical"",
+  ""urgency"": 5,
+  ""summary"": ""Android settings page crashing"",
+  ""needs_human"": true
+}"
+mistral:7b,prompt_only,0.0,The app crashes every time I open the settings page on Android.,2,ok_first_try,"{
+  ""category"": ""technical"",
+  ""urgency"": 5,
+  ""summary"": ""Android settings page crashing"",
+  ""needs_human"": true
+}"
+mistral:7b,prompt_only,0.0,The app crashes every time I open the settings page on Android.,3,ok_first_try,"{
+  ""category"": ""technical"",
+  ""urgency"": 5,
+  ""summary"": ""Android settings page crashing"",
+  ""needs_human"": true
+}"
+mistral:7b,prompt_only,0.0,I forgot my password and the reset email never arrives.,1,ok_first_try,"{
+  ""category"": ""technical"",
+  ""urgency"": 5,
+  ""summary"": ""Forgot password, no reset email"",
+  ""needs_human"": true
+}"
+mistral:7b,prompt_only,0.0,I forgot my password and the reset email never arrives.,2,ok_first_try,"{
+  ""category"": ""technical"",
+  ""urgency"": 5,
+  ""summary"": ""Forgot password, no reset email"",
+  ""needs_human"": true
+}"
+mistral:7b,prompt_only,0.0,I forgot my password and the reset email never arrives.,3,ok_first_try,"{
+  ""category"": ""technical"",
+  ""urgency"": 5,
+  ""summary"": ""Forgot password, no reset email"",
+  ""needs_human"": true
+}"
+mistral:7b,prompt_only,0.0,Do you offer a student discount?,1,ok_first_try,"{
+  ""category"": ""account"",
+  ""urgency"": 3,
+  ""summary"": ""Inquiry about student discount"",
+  ""needs_human"": true
+}"
+mistral:7b,prompt_only,0.0,Do you offer a student discount?,2,ok_first_try,"{
+  ""category"": ""account"",
+  ""urgency"": 3,
+  ""summary"": ""Inquiry about student discount"",
+  ""needs_human"": true
+}"
+mistral:7b,prompt_only,0.0,Do you offer a student discount?,3,ok_first_try,"{
+  ""category"": ""account"",
+  ""urgency"": 3,
+  ""summary"": ""Inquiry about student discount"",
+  ""needs_human"": true
+}"
+mistral:7b,prompt_only,0.0,URGENT: our whole team cannot log in and we have a demo in 1 hour!,1,ok_first_try,"{
+  ""category"": ""technical"",
+  ""urgency"": 5,
+  ""summary"": ""Whole team unable to log in before demo"",
+  ""needs_human"": true
+}"
+mistral:7b,prompt_only,0.0,URGENT: our whole team cannot log in and we have a demo in 1 hour!,2,ok_first_try,"{
+  ""category"": ""technical"",
+  ""urgency"": 5,
+  ""summary"": ""Whole team unable to log in before demo"",
+  ""needs_human"": true
+}"
+mistral:7b,prompt_only,0.0,URGENT: our whole team cannot log in and we have a demo in 1 hour!,3,ok_first_try,"{
+  ""category"": ""technical"",
+  ""urgency"": 5,
+  ""summary"": ""Whole team unable to log in before demo"",
+  ""needs_human"": true
+}"
+mistral:7b,prompt_only,0.0,Please update the billing address on my invoice.,1,ok_first_try,"{
+  ""category"": ""billing"",
+  ""urgency"": 3,
+  ""summary"": ""Update billing address"",
+  ""needs_human"": true
+}"
+mistral:7b,prompt_only,0.0,Please update the billing address on my invoice.,2,ok_first_try,"{
+  ""category"": ""billing"",
+  ""urgency"": 3,
+  ""summary"": ""Update billing address"",
+  ""needs_human"": true
+}"
+mistral:7b,prompt_only,0.0,Please update the billing address on my invoice.,3,ok_first_try,"{
+  ""category"": ""billing"",
+  ""urgency"": 3,
+  ""summary"": ""Update billing address"",
+  ""needs_human"": true
+}"
+mistral:7b,prompt_only,0.0,The export to CSV button does nothing when I click it.,1,ok_first_try,"{
+  ""category"": ""technical"",
+  ""urgency"": 3,
+  ""summary"": ""Issue with application functionality"",
+  ""needs_human"": true
+}"
+mistral:7b,prompt_only,0.0,The export to CSV button does nothing when I click it.,2,ok_first_try,"{
+  ""category"": ""technical"",
+  ""urgency"": 3,
+  ""summary"": ""Issue with app functionality"",
+  ""needs_human"": true
+}"
+mistral:7b,prompt_only,0.0,The export to CSV button does nothing when I click it.,3,ok_first_try,"{
+  ""category"": ""technical"",
+  ""urgency"": 3,
+  ""summary"": ""Issue with app functionality"",
+  ""needs_human"": true
+}"
+mistral:7b,prompt_only,0.0,I want to delete my account and all my data.,1,ok_first_try,"{
+  ""category"": ""account"",
+  ""urgency"": 5,
+  ""summary"": ""Account deletion request"",
+  ""needs_human"": true
+}"
+mistral:7b,prompt_only,0.0,I want to delete my account and all my data.,2,ok_first_try,"{
+  ""category"": ""account"",
+  ""urgency"": 5,
+  ""summary"": ""Account deletion request"",
+  ""needs_human"": true
+}"
+mistral:7b,prompt_only,0.0,I want to delete my account and all my data.,3,ok_first_try,"{
+  ""category"": ""account"",
+  ""urgency"": 5,
+  ""summary"": ""Account deletion request"",
+  ""needs_human"": true
+}"
+mistral:7b,prompt_only,0.7,"I was charged twice for my subscription this month, please refund one.",1,ok_first_try,"{
+  ""category"": ""billing"",
+  ""urgency"": 4,
+  ""summary"": ""Double charge for subscription"",
+  ""needs_human"": true
+}"
+mistral:7b,prompt_only,0.7,"I was charged twice for my subscription this month, please refund one.",2,ok_first_try,"{
+  ""category"": ""billing"",
+  ""urgency"": 5,
+  ""summary"": ""Double charge for subscription"",
+  ""needs_human"": true
+}"
+mistral:7b,prompt_only,0.7,"I was charged twice for my subscription this month, please refund one.",3,ok_first_try,"{
+  ""category"": ""billing"",
+  ""urgency"": 4,
+  ""summary"": ""Double billing for subscription"",
+  ""needs_human"": true
+}"
+mistral:7b,prompt_only,0.7,The app crashes every time I open the settings page on Android.,1,ok_first_try,"{
+  ""category"": ""technical"",
+  ""urgency"": 4,
+  ""summary"": ""Android Settings Page Crash"",
+  ""needs_human"": true
+}"
+mistral:7b,prompt_only,0.7,The app crashes every time I open the settings page on Android.,2,ok_first_try,"{
+  ""category"": ""technical"",
+  ""urgency"": 5,
+  ""summary"": ""Android settings page crashing issue"",
+  ""needs_human"": true
+}"
+mistral:7b,prompt_only,0.7,The app crashes every time I open the settings page on Android.,3,ok_first_try,"{
+  ""category"": ""technical"",
+  ""urgency"": 5,
+  ""summary"": ""Android app crashes upon opening settings"",
+  ""needs_human"": true
+}"
+mistral:7b,prompt_only,0.7,I forgot my password and the reset email never arrives.,1,ok_first_try,"{
+  ""category"": ""technical"",
+  ""urgency"": ""5"",
+  ""summary"": ""Forgot password, reset email not received"",
+  ""needs_human"": ""true""
+}"
+mistral:7b,prompt_only,0.7,I forgot my password and the reset email never arrives.,2,ok_first_try,"{
+  ""category"": ""technical"",
+  ""urgency"": 5,
+  ""summary"": ""Forgot password - no reset email received"",
+  ""needs_human"": true
+}"
+mistral:7b,prompt_only,0.7,I forgot my password and the reset email never arrives.,3,ok_first_try,"{
+  ""category"": ""technical"",
+  ""urgency"": 5,
+  ""summary"": ""Forgot password - no reset email"",
+  ""needs_human"": true
+}"
+mistral:7b,prompt_only,0.7,Do you offer a student discount?,1,ok_first_try,"{
+  ""category"": ""account"",
+  ""urgency"": 3,
+  ""summary"": ""Inquiry about student discount"",
+  ""needs_human"": true
+}"
+mistral:7b,prompt_only,0.7,Do you offer a student discount?,2,ok_first_try,"{
+  ""category"": ""account"",
+  ""urgency"": 3,
+  ""summary"": ""Do you offer a student discount?"",
+  ""needs_human"": true
+}"
+mistral:7b,prompt_only,0.7,Do you offer a student discount?,3,ok_first_try,"{
+  ""category"": ""account"",
+  ""urgency"": 2,
+  ""summary"": ""Do you offer a student discount?"",
+  ""needs_human"": true
+}"
+mistral:7b,prompt_only,0.7,URGENT: our whole team cannot log in and we have a demo in 1 hour!,1,ok_first_try,"{
+  ""category"": ""technical"",
+  ""urgency"": ""5"",
+  ""summary"": ""Whole team unable to log in before demo"",
+  ""needs_human"": ""true""
+}"
+mistral:7b,prompt_only,0.7,URGENT: our whole team cannot log in and we have a demo in 1 hour!,2,ok_first_try,"{
+  ""category"": ""technical"",
+  ""urgency"": 5,
+  ""summary"": ""Whole team unable to log in before demo"",
+  ""needs_human"": true
+}"
+mistral:7b,prompt_only,0.7,URGENT: our whole team cannot log in and we have a demo in 1 hour!,3,ok_first_try,"{
+  ""category"": ""technical"",
+  ""urgency"": 5,
+  ""summary"": ""Whole team unable to log in before demo"",
+  ""needs_human"": true
+}"
+mistral:7b,prompt_only,0.7,Please update the billing address on my invoice.,1,ok_first_try,"{
+  ""category"": ""billing"",
+  ""urgency"": 3,
+  ""summary"": ""Update billing address"",
+  ""needs_human"": true
+}"
+mistral:7b,prompt_only,0.7,Please update the billing address on my invoice.,2,ok_first_try,"{
+  ""category"": ""billing"",
+  ""urgency"": 3,
+  ""summary"": ""Update billing address"",
+  ""needs_human"": true
+}"
+mistral:7b,prompt_only,0.7,Please update the billing address on my invoice.,3,ok_first_try,"{
+  ""category"": ""billing"",
+  ""urgency"": 3,
+  ""summary"": ""Update billing address"",
+  ""needs_human"": true
+}"
+mistral:7b,prompt_only,0.7,The export to CSV button does nothing when I click it.,1,ok_first_try,"{
+  ""category"": ""technical"",
+  ""urgency"": 3,
+  ""summary"": ""Issue with software functionality"",
+  ""needs_human"": true
+}"
+mistral:7b,prompt_only,0.7,The export to CSV button does nothing when I click it.,2,ok_first_try,"{
+  ""category"": ""technical"",
+  ""urgency"": 3,
+  ""summary"": ""Issue with software functionality"",
+  ""needs_human"": true
+}"
+mistral:7b,prompt_only,0.7,The export to CSV button does nothing when I click it.,3,ok_first_try,"{
+  ""category"": ""technical"",
+  ""urgency"": 3,
+  ""summary"": ""Issue with app functionality"",
+  ""needs_human"": true
+}"
+mistral:7b,prompt_only,0.7,I want to delete my account and all my data.,1,ok_first_try,"{
+  ""category"": ""account"",
+  ""urgency"": 5,
+  ""summary"": ""Account deletion request"",
+  ""needs_human"": true
+}"
+mistral:7b,prompt_only,0.7,I want to delete my account and all my data.,2,ok_first_try,"{
+  ""category"": ""account"",
+  ""urgency"": 5,
+  ""summary"": ""Account deletion request"",
+  ""needs_human"": true
+}"
+mistral:7b,prompt_only,0.7,I want to delete my account and all my data.,3,ok_first_try,"{
+  ""category"": ""account"",
+  ""urgency"": 5,
+  ""summary"": ""Account deletion request"",
+  ""needs_human"": true
+}"

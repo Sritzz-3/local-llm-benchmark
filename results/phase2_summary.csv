@@ -1,0 +1,13 @@
+model,mode,temp,ok_first_try,failed,avg_unique_outputs_per_ticket
+llama3.2:3b,enforced,0.0,1.0,0.0,1.0
+llama3.2:3b,enforced,0.7,1.0,0.0,2.75
+llama3.2:3b,prompt_only,0.0,1.0,0.0,1.0
+llama3.2:3b,prompt_only,0.7,1.0,0.0,2.5
+mistral:7b,enforced,0.0,1.0,0.0,1.12
+mistral:7b,enforced,0.7,1.0,0.0,2.62
+mistral:7b,prompt_only,0.0,1.0,0.0,1.12
+mistral:7b,prompt_only,0.7,1.0,0.0,2.25
+phi4-mini,enforced,0.0,1.0,0.0,1.0
+phi4-mini,enforced,0.7,1.0,0.0,2.75
+phi4-mini,prompt_only,0.0,0.0,1.0,1.0
+phi4-mini,prompt_only,0.7,0.0,1.0,2.75
